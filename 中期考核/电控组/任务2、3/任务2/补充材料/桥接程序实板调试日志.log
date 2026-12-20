@@ -1,0 +1,852 @@
+2026-12-18 20:26:54.119 [BRIDGE] COM port opened: COM3 115200 8N1; log=<BRIDGE_DIR>\logs\debug_20261218_202654_116ms.log
+2026-12-18 20:26:54.120 [BRIDGE] angle_source=<PROJECT_ROOT>\x64\Release\OpenCVCourse-.exe
+2026-12-18 20:26:54.130 [BRIDGE] C++ bridge started; servo target=90.0 deg; press Ctrl+C to stop
+2026-12-18 20:26:54.130 [TX_MCU] PING | reverse-link check
+2026-12-18 20:26:54.146 [MCU_RX] PONG,t=213056,rxok=360
+2026-12-18 20:26:54.286 [MCU_RX] STATE,t=213200,pos=90000,target=90000,vel=0,pulse=1500,mode=IDLE,rxok=360,rxerr=0,txdrop=0
+2026-12-18 20:26:54.316 [VISION] [VisionBridgeSource] video=<VISION_INPUT_VIDEO> fps=30.000 pace=on
+2026-12-18 20:26:54.437 [TX_MCU] G 90 90 | send_seq=1 estimated_yaw_deg=+0.000 servo_target_deg=90.000
+2026-12-18 20:26:54.456 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=361
+2026-12-18 20:26:54.487 [MCU_RX] STATE,t=213400,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=361,rxerr=0,txdrop=0
+2026-12-18 20:26:54.497 [TX_MCU] G 90 90 | send_seq=2 estimated_yaw_deg=-0.311 servo_target_deg=89.689
+2026-12-18 20:26:54.503 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=362
+2026-12-18 20:26:54.559 [TX_MCU] G 90 90 | send_seq=3 estimated_yaw_deg=-0.311 servo_target_deg=89.689
+2026-12-18 20:26:54.566 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=363
+2026-12-18 20:26:54.637 [TX_MCU] G 90 90 | send_seq=4 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.644 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=364
+2026-12-18 20:26:54.691 [MCU_RX] STATE,t=213600,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=364,rxerr=0,txdrop=0
+2026-12-18 20:26:54.700 [TX_MCU] G 90 90 | send_seq=5 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.706 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=365
+2026-12-18 20:26:54.761 [TX_MCU] G 90 90 | send_seq=6 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.768 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=366
+2026-12-18 20:26:54.839 [TX_MCU] G 90 90 | send_seq=7 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.846 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=367
+2026-12-18 20:26:54.891 [MCU_RX] STATE,t=213800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=367,rxerr=0,txdrop=0
+2026-12-18 20:26:54.900 [TX_MCU] G 90 90 | send_seq=8 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.907 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=368
+2026-12-18 20:26:54.962 [TX_MCU] G 90 90 | send_seq=9 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:54.968 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=369
+2026-12-18 20:26:55.037 [TX_MCU] G 90 90 | send_seq=10 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.044 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=370
+2026-12-18 20:26:55.091 [MCU_RX] STATE,t=214000,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=370,rxerr=0,txdrop=0
+2026-12-18 20:26:55.099 [TX_MCU] G 90 90 | send_seq=11 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.106 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=371
+2026-12-18 20:26:55.161 [TX_MCU] G 90 90 | send_seq=12 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.169 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=372
+2026-12-18 20:26:55.240 [TX_MCU] G 90 90 | send_seq=13 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.246 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=373
+2026-12-18 20:26:55.293 [MCU_RX] STATE,t=214200,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=373,rxerr=0,txdrop=0
+2026-12-18 20:26:55.302 [TX_MCU] G 90 90 | send_seq=14 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.308 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=374
+2026-12-18 20:26:55.364 [TX_MCU] G 90 90 | send_seq=15 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.371 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=375
+2026-12-18 20:26:55.425 [TX_MCU] G 90 90 | send_seq=16 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.433 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=376
+2026-12-18 20:26:55.495 [MCU_RX] STATE,t=214400,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=376,rxerr=0,txdrop=0
+2026-12-18 20:26:55.505 [TX_MCU] G 90 90 | send_seq=17 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.526 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=377
+2026-12-18 20:26:55.566 [TX_MCU] G 90 90 | send_seq=18 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.587 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=378
+2026-12-18 20:26:55.627 [TX_MCU] G 90 90 | send_seq=19 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.634 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=379
+2026-12-18 20:26:55.697 [MCU_RX] STATE,t=214600,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=379,rxerr=0,txdrop=0
+2026-12-18 20:26:55.705 [TX_MCU] G 90 90 | send_seq=20 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.712 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=380
+2026-12-18 20:26:55.768 [TX_MCU] G 90 90 | send_seq=21 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.775 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=381
+2026-12-18 20:26:55.830 [TX_MCU] G 90 90 | send_seq=22 estimated_yaw_deg=-0.155 servo_target_deg=89.845
+2026-12-18 20:26:55.837 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=382
+2026-12-18 20:26:55.884 [MCU_RX] STATE,t=214800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=382,rxerr=0,txdrop=0
+2026-12-18 20:26:55.894 [TX_MCU] G 93 90 | send_seq=23 estimated_yaw_deg=+2.652 servo_target_deg=92.652
+2026-12-18 20:26:55.915 [MCU_RX] ACK,cmd=G,target_mdeg=93000,max_speed_dps=300,rxok=383
+2026-12-18 20:26:55.970 [TX_MCU] G 99 90 | send_seq=24 estimated_yaw_deg=+9.307 servo_target_deg=99.307
+2026-12-18 20:26:55.977 [MCU_RX] ACK,cmd=G,target_mdeg=99000,max_speed_dps=300,rxok=384
+2026-12-18 20:26:56.032 [TX_MCU] G 106 90 | send_seq=25 estimated_yaw_deg=+16.071 servo_target_deg=106.071
+2026-12-18 20:26:56.038 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=385
+2026-12-18 20:26:56.084 [MCU_RX] STATE,t=215000,pos=103974,target=106000,vel=1163,pulse=1655,mode=G,rxok=385,rxerr=0,txdrop=0
+2026-12-18 20:26:56.093 [TX_MCU] G 111 90 | send_seq=26 estimated_yaw_deg=+21.249 servo_target_deg=111.249
+2026-12-18 20:26:56.100 [MCU_RX] ACK,cmd=G,target_mdeg=111000,max_speed_dps=300,rxok=386
+2026-12-18 20:26:56.170 [TX_MCU] G 114 90 | send_seq=27 estimated_yaw_deg=+24.393 servo_target_deg=114.393
+2026-12-18 20:26:56.176 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=387
+2026-12-18 20:26:56.230 [TX_MCU] G 115 90 | send_seq=28 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.238 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=388
+2026-12-18 20:26:56.286 [MCU_RX] STATE,t=215200,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=388,rxerr=0,txdrop=0
+2026-12-18 20:26:56.295 [TX_MCU] G 115 90 | send_seq=29 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.302 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=389
+2026-12-18 20:26:56.373 [TX_MCU] G 115 90 | send_seq=30 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.395 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=390
+2026-12-18 20:26:56.434 [TX_MCU] G 115 90 | send_seq=31 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.441 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=391
+2026-12-18 20:26:56.487 [MCU_RX] STATE,t=215400,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=391,rxerr=0,txdrop=0
+2026-12-18 20:26:56.496 [TX_MCU] G 115 90 | send_seq=32 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.503 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=392
+2026-12-18 20:26:56.560 [TX_MCU] G 115 90 | send_seq=33 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.582 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=393
+2026-12-18 20:26:56.638 [TX_MCU] G 115 90 | send_seq=34 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.660 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=394
+2026-12-18 20:26:56.691 [MCU_RX] STATE,t=215600,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=394,rxerr=0,txdrop=0
+2026-12-18 20:26:56.700 [TX_MCU] G 115 90 | send_seq=35 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.706 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=395
+2026-12-18 20:26:56.764 [TX_MCU] G 115 90 | send_seq=36 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+2026-12-18 20:26:56.785 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=396
+2026-12-18 20:26:56.840 [TX_MCU] G 116 90 | send_seq=37 estimated_yaw_deg=+26.419 servo_target_deg=116.419
+2026-12-18 20:26:56.847 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=397
+2026-12-18 20:26:56.893 [MCU_RX] STATE,t=215800,pos=116000,target=116000,vel=0,pulse=1789,mode=G,rxok=397,rxerr=0,txdrop=0
+2026-12-18 20:26:56.901 [TX_MCU] G 116 90 | send_seq=38 estimated_yaw_deg=+26.285 servo_target_deg=116.285
+2026-12-18 20:26:56.908 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=398
+2026-12-18 20:26:56.963 [TX_MCU] G 114 90 | send_seq=39 estimated_yaw_deg=+24.287 servo_target_deg=114.287
+2026-12-18 20:26:56.984 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=399
+2026-12-18 20:26:57.040 [TX_MCU] G 111 90 | send_seq=40 estimated_yaw_deg=+20.631 servo_target_deg=110.631
+2026-12-18 20:26:57.046 [MCU_RX] ACK,cmd=G,target_mdeg=111000,max_speed_dps=300,rxok=400
+2026-12-18 20:26:57.092 [MCU_RX] STATE,t=216000,pos=112000,target=111000,vel=-800,pulse=1744,mode=G,rxok=400,rxerr=0,txdrop=0
+2026-12-18 20:26:57.103 [TX_MCU] G 106 90 | send_seq=41 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.123 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=401
+2026-12-18 20:26:57.166 [TX_MCU] G 106 90 | send_seq=42 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.187 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=402
+2026-12-18 20:26:57.228 [TX_MCU] G 106 90 | send_seq=43 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.248 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=403
+2026-12-18 20:26:57.295 [MCU_RX] STATE,t=216200,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=403,rxerr=0,txdrop=0
+2026-12-18 20:26:57.304 [TX_MCU] G 106 90 | send_seq=44 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.311 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=404
+2026-12-18 20:26:57.368 [TX_MCU] G 106 90 | send_seq=45 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.389 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=405
+2026-12-18 20:26:57.428 [TX_MCU] G 106 90 | send_seq=46 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.450 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=406
+2026-12-18 20:26:57.496 [MCU_RX] STATE,t=216400,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=406,rxerr=0,txdrop=0
+2026-12-18 20:26:57.506 [TX_MCU] G 106 90 | send_seq=47 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.512 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=407
+2026-12-18 20:26:57.568 [TX_MCU] G 106 90 | send_seq=48 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.589 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=408
+2026-12-18 20:26:57.629 [TX_MCU] G 106 90 | send_seq=49 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.635 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=409
+2026-12-18 20:26:57.696 [MCU_RX] STATE,t=216600,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=409,rxerr=0,txdrop=0
+2026-12-18 20:26:57.705 [TX_MCU] G 106 90 | send_seq=50 estimated_yaw_deg=+16.440 servo_target_deg=106.440
+2026-12-18 20:26:57.712 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=410
+2026-12-18 20:26:57.768 [TX_MCU] G 101 90 | send_seq=51 estimated_yaw_deg=+11.268 servo_target_deg=101.268
+2026-12-18 20:26:57.774 [MCU_RX] ACK,cmd=G,target_mdeg=101000,max_speed_dps=300,rxok=411
+2026-12-18 20:26:57.830 [TX_MCU] G 94 90 | send_seq=52 estimated_yaw_deg=+3.908 servo_target_deg=93.908
+2026-12-18 20:26:57.851 [MCU_RX] ACK,cmd=G,target_mdeg=94000,max_speed_dps=300,rxok=412
+2026-12-18 20:26:57.883 [MCU_RX] STATE,t=216800,pos=95826,target=94000,vel=-1099,pulse=1565,mode=G,rxok=412,rxerr=0,txdrop=0
+2026-12-18 20:26:57.907 [TX_MCU] G 86 90 | send_seq=53 estimated_yaw_deg=-4.479 servo_target_deg=85.521
+2026-12-18 20:26:57.914 [MCU_RX] ACK,cmd=G,target_mdeg=86000,max_speed_dps=300,rxok=413
+2026-12-18 20:26:57.970 [TX_MCU] G 78 90 | send_seq=54 estimated_yaw_deg=-11.703 servo_target_deg=78.297
+2026-12-18 20:26:57.991 [MCU_RX] ACK,cmd=G,target_mdeg=78000,max_speed_dps=300,rxok=414
+2026-12-18 20:26:58.032 [TX_MCU] G 73 90 | send_seq=55 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.052 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=415
+2026-12-18 20:26:58.084 [MCU_RX] STATE,t=217000,pos=74056,target=73000,vel=-963,pulse=1323,mode=G,rxok=415,rxerr=0,txdrop=0
+2026-12-18 20:26:58.093 [TX_MCU] G 73 90 | send_seq=56 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.101 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=416
+2026-12-18 20:26:58.172 [TX_MCU] G 73 90 | send_seq=57 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.179 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=417
+2026-12-18 20:26:58.235 [TX_MCU] G 73 90 | send_seq=58 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.241 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=418
+2026-12-18 20:26:58.288 [MCU_RX] STATE,t=217200,pos=73000,target=73000,vel=0,pulse=1311,mode=G,rxok=418,rxerr=0,txdrop=0
+2026-12-18 20:26:58.296 [TX_MCU] G 73 90 | send_seq=59 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.303 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=419
+2026-12-18 20:26:58.360 [TX_MCU] G 73 90 | send_seq=60 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.381 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=420
+2026-12-18 20:26:58.437 [TX_MCU] G 73 90 | send_seq=61 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.458 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=421
+2026-12-18 20:26:58.490 [MCU_RX] STATE,t=217400,pos=73000,target=73000,vel=0,pulse=1311,mode=G,rxok=421,rxerr=0,txdrop=0
+2026-12-18 20:26:58.499 [TX_MCU] G 73 90 | send_seq=62 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.506 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=422
+2026-12-18 20:26:58.562 [TX_MCU] G 73 90 | send_seq=63 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.569 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=423
+2026-12-18 20:26:58.641 [TX_MCU] G 73 90 | send_seq=64 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.647 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=424
+2026-12-18 20:26:58.695 [MCU_RX] STATE,t=217600,pos=73000,target=73000,vel=0,pulse=1311,mode=G,rxok=424,rxerr=0,txdrop=0
+2026-12-18 20:26:58.704 [TX_MCU] G 73 90 | send_seq=65 estimated_yaw_deg=-16.722 servo_target_deg=73.278
+2026-12-18 20:26:58.710 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=425
+2026-12-18 20:26:58.766 [TX_MCU] G 66 90 | send_seq=66 estimated_yaw_deg=-24.403 servo_target_deg=65.597
+2026-12-18 20:26:58.773 [MCU_RX] ACK,cmd=G,target_mdeg=66000,max_speed_dps=300,rxok=426
+2026-12-18 20:26:58.828 [TX_MCU] G 64 90 | send_seq=67 estimated_yaw_deg=-26.319 servo_target_deg=63.681
+2026-12-18 20:26:58.835 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=427
+2026-12-18 20:26:58.882 [MCU_RX] STATE,t=217800,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=427,rxerr=0,txdrop=0
+2026-12-18 20:26:58.907 [TX_MCU] G 64 90 | send_seq=68 estimated_yaw_deg=-26.411 servo_target_deg=63.589
+2026-12-18 20:26:58.913 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=428
+2026-12-18 20:26:58.968 [TX_MCU] G 65 90 | send_seq=69 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:58.975 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=429
+2026-12-18 20:26:59.031 [TX_MCU] G 65 90 | send_seq=70 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.051 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=430
+2026-12-18 20:26:59.083 [MCU_RX] STATE,t=218000,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=430,rxerr=0,txdrop=0
+2026-12-18 20:26:59.107 [TX_MCU] G 65 90 | send_seq=71 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.114 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=431
+2026-12-18 20:26:59.168 [TX_MCU] G 65 90 | send_seq=72 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.175 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=432
+2026-12-18 20:26:59.230 [TX_MCU] G 65 90 | send_seq=73 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.236 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=433
+2026-12-18 20:26:59.282 [MCU_RX] STATE,t=218200,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=433,rxerr=0,txdrop=0
+2026-12-18 20:26:59.307 [TX_MCU] G 65 90 | send_seq=74 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.314 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=434
+2026-12-18 20:26:59.370 [TX_MCU] G 65 90 | send_seq=75 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.391 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=435
+2026-12-18 20:26:59.431 [TX_MCU] G 65 90 | send_seq=76 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.438 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=436
+2026-12-18 20:26:59.484 [MCU_RX] STATE,t=218400,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=436,rxerr=0,txdrop=0
+2026-12-18 20:26:59.492 [TX_MCU] G 65 90 | send_seq=77 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.499 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=437
+2026-12-18 20:26:59.570 [TX_MCU] G 65 90 | send_seq=78 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.578 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=438
+2026-12-18 20:26:59.633 [TX_MCU] G 65 90 | send_seq=79 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.640 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=439
+2026-12-18 20:26:59.686 [MCU_RX] STATE,t=218600,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=439,rxerr=0,txdrop=0
+2026-12-18 20:26:59.695 [TX_MCU] G 65 90 | send_seq=80 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.702 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=440
+2026-12-18 20:26:59.773 [TX_MCU] G 65 90 | send_seq=81 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.793 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=441
+2026-12-18 20:26:59.832 [TX_MCU] G 65 90 | send_seq=82 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.841 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=442
+2026-12-18 20:26:59.887 [MCU_RX] STATE,t=218800,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=442,rxerr=0,txdrop=0
+2026-12-18 20:26:59.895 [TX_MCU] G 65 90 | send_seq=83 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.903 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=443
+2026-12-18 20:26:59.974 [TX_MCU] G 65 90 | send_seq=84 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:26:59.981 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=444
+2026-12-18 20:27:00.036 [TX_MCU] G 65 90 | send_seq=85 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.043 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=445
+2026-12-18 20:27:00.089 [MCU_RX] STATE,t=219000,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=445,rxerr=0,txdrop=0
+2026-12-18 20:27:00.098 [TX_MCU] G 65 90 | send_seq=86 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.104 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=446
+2026-12-18 20:27:00.160 [TX_MCU] G 65 90 | send_seq=87 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.166 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=447
+2026-12-18 20:27:00.237 [TX_MCU] G 65 90 | send_seq=88 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.244 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=448
+2026-12-18 20:27:00.290 [MCU_RX] STATE,t=219200,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=448,rxerr=0,txdrop=0
+2026-12-18 20:27:00.298 [TX_MCU] G 65 90 | send_seq=89 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.306 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=449
+2026-12-18 20:27:00.361 [TX_MCU] G 65 90 | send_seq=90 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.368 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=450
+2026-12-18 20:27:00.438 [TX_MCU] G 65 90 | send_seq=91 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.445 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=451
+2026-12-18 20:27:00.491 [MCU_RX] STATE,t=219400,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=451,rxerr=0,txdrop=0
+2026-12-18 20:27:00.499 [TX_MCU] G 65 90 | send_seq=92 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.508 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=452
+2026-12-18 20:27:00.564 [TX_MCU] G 65 90 | send_seq=93 estimated_yaw_deg=-25.326 servo_target_deg=64.674
+2026-12-18 20:27:00.570 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=453
+2026-12-18 20:27:00.640 [TX_MCU] G 103 90 | send_seq=94 estimated_yaw_deg=+12.604 servo_target_deg=102.604
+2026-12-18 20:27:00.647 [MCU_RX] ACK,cmd=G,target_mdeg=103000,max_speed_dps=300,rxok=454
+2026-12-18 20:27:00.694 [MCU_RX] STATE,t=219600,pos=67000,target=103000,vel=800,pulse=1244,mode=G,rxok=454,rxerr=0,txdrop=0
+2026-12-18 20:27:00.703 [TX_MCU] G 106 90 | send_seq=95 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:00.710 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=455
+2026-12-18 20:27:00.767 [TX_MCU] G 106 90 | send_seq=96 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:00.788 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=456
+2026-12-18 20:27:00.828 [TX_MCU] G 106 90 | send_seq=97 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:00.835 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=457
+2026-12-18 20:27:00.897 [MCU_RX] STATE,t=219800,pos=105280,target=106000,vel=1028,pulse=1670,mode=G,rxok=457,rxerr=0,txdrop=0
+2026-12-18 20:27:00.906 [TX_MCU] G 106 90 | send_seq=98 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:00.928 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=458
+2026-12-18 20:27:00.969 [TX_MCU] G 106 90 | send_seq=99 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:00.976 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=459
+2026-12-18 20:27:01.030 [TX_MCU] G 106 90 | send_seq=100 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.036 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=460
+2026-12-18 20:27:01.082 [MCU_RX] STATE,t=220000,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=460,rxerr=0,txdrop=0
+2026-12-18 20:27:01.106 [TX_MCU] G 106 90 | send_seq=101 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.127 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=461
+2026-12-18 20:27:01.167 [TX_MCU] G 106 90 | send_seq=102 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.174 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=462
+2026-12-18 20:27:01.228 [TX_MCU] G 106 90 | send_seq=103 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.235 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=463
+2026-12-18 20:27:01.282 [MCU_RX] STATE,t=220200,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=463,rxerr=0,txdrop=0
+2026-12-18 20:27:01.307 [TX_MCU] G 106 90 | send_seq=104 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.313 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=464
+2026-12-18 20:27:01.370 [TX_MCU] G 106 90 | send_seq=105 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.376 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=465
+2026-12-18 20:27:01.431 [TX_MCU] G 106 90 | send_seq=106 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.439 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=466
+2026-12-18 20:27:01.485 [MCU_RX] STATE,t=220400,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=466,rxerr=0,txdrop=0
+2026-12-18 20:27:01.493 [TX_MCU] G 106 90 | send_seq=107 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.500 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=467
+2026-12-18 20:27:01.571 [TX_MCU] G 106 90 | send_seq=108 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.578 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=468
+2026-12-18 20:27:01.634 [TX_MCU] G 106 90 | send_seq=109 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.655 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=469
+2026-12-18 20:27:01.685 [MCU_RX] STATE,t=220600,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=469,rxerr=0,txdrop=0
+2026-12-18 20:27:01.695 [TX_MCU] G 106 90 | send_seq=110 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.716 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=470
+2026-12-18 20:27:01.773 [TX_MCU] G 106 90 | send_seq=111 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.779 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=471
+2026-12-18 20:27:01.836 [TX_MCU] G 106 90 | send_seq=112 estimated_yaw_deg=+16.396 servo_target_deg=106.396
+2026-12-18 20:27:01.843 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=472
+2026-12-18 20:27:01.889 [MCU_RX] STATE,t=220800,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=472,rxerr=0,txdrop=0
+2026-12-18 20:27:01.898 [TX_MCU] G 105 90 | send_seq=113 estimated_yaw_deg=+14.794 servo_target_deg=104.794
+2026-12-18 20:27:01.905 [MCU_RX] ACK,cmd=G,target_mdeg=105000,max_speed_dps=300,rxok=473
+2026-12-18 20:27:01.961 [TX_MCU] G 97 90 | send_seq=114 estimated_yaw_deg=+7.064 servo_target_deg=97.064
+2026-12-18 20:27:01.967 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=474
+2026-12-18 20:27:02.038 [TX_MCU] G 73 90 | send_seq=115 estimated_yaw_deg=-16.774 servo_target_deg=73.226
+2026-12-18 20:27:02.045 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=475
+2026-12-18 20:27:02.092 [MCU_RX] STATE,t=221000,pos=92408,target=73000,vel=-1832,pulse=1527,mode=G,rxok=475,rxerr=0,txdrop=0
+2026-12-18 20:27:02.101 [TX_MCU] G 63 90 | send_seq=116 estimated_yaw_deg=-26.542 servo_target_deg=63.458
+2026-12-18 20:27:02.122 [MCU_RX] ACK,cmd=G,target_mdeg=63000,max_speed_dps=300,rxok=476
+2026-12-18 20:27:02.161 [TX_MCU] G 64 90 | send_seq=117 estimated_yaw_deg=-25.868 servo_target_deg=64.132
+2026-12-18 20:27:02.167 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=477
+2026-12-18 20:27:02.238 [TX_MCU] G 65 90 | send_seq=118 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.245 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=478
+2026-12-18 20:27:02.292 [MCU_RX] STATE,t=221200,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=478,rxerr=0,txdrop=0
+2026-12-18 20:27:02.301 [TX_MCU] G 65 90 | send_seq=119 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.307 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=479
+2026-12-18 20:27:02.363 [TX_MCU] G 65 90 | send_seq=120 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.369 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=480
+2026-12-18 20:27:02.438 [TX_MCU] G 65 90 | send_seq=121 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.444 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=481
+2026-12-18 20:27:02.491 [MCU_RX] STATE,t=221400,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=481,rxerr=0,txdrop=0
+2026-12-18 20:27:02.499 [TX_MCU] G 65 90 | send_seq=122 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.506 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=482
+2026-12-18 20:27:02.561 [TX_MCU] G 65 90 | send_seq=123 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.567 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=483
+2026-12-18 20:27:02.639 [TX_MCU] G 65 90 | send_seq=124 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.645 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=484
+2026-12-18 20:27:02.693 [MCU_RX] STATE,t=221600,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=484,rxerr=0,txdrop=0
+2026-12-18 20:27:02.703 [TX_MCU] G 65 90 | send_seq=125 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.724 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=485
+2026-12-18 20:27:02.764 [TX_MCU] G 65 90 | send_seq=126 estimated_yaw_deg=-25.390 servo_target_deg=64.610
+2026-12-18 20:27:02.771 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=486
+2026-12-18 20:27:02.827 [TX_MCU] G 66 90 | send_seq=127 estimated_yaw_deg=-23.637 servo_target_deg=66.363
+2026-12-18 20:27:02.833 [MCU_RX] ACK,cmd=G,target_mdeg=66000,max_speed_dps=300,rxok=487
+2026-12-18 20:27:02.894 [MCU_RX] STATE,t=221800,pos=66000,target=66000,vel=0,pulse=1233,mode=G,rxok=487,rxerr=0,txdrop=0
+2026-12-18 20:27:02.903 [TX_MCU] G 75 90 | send_seq=128 estimated_yaw_deg=-14.772 servo_target_deg=75.228
+2026-12-18 20:27:02.911 [MCU_RX] ACK,cmd=G,target_mdeg=75000,max_speed_dps=300,rxok=488
+2026-12-18 20:27:02.966 [TX_MCU] G 104 90 | send_seq=129 estimated_yaw_deg=+14.190 servo_target_deg=104.190
+2026-12-18 20:27:02.973 [MCU_RX] ACK,cmd=G,target_mdeg=104000,max_speed_dps=300,rxok=489
+2026-12-18 20:27:03.029 [TX_MCU] G 114 90 | send_seq=130 estimated_yaw_deg=+23.542 servo_target_deg=113.542
+2026-12-18 20:27:03.036 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=490
+2026-12-18 20:27:03.097 [MCU_RX] STATE,t=222000,pos=95898,target=114000,vel=2898,pulse=1566,mode=G,rxok=490,rxerr=0,txdrop=0
+2026-12-18 20:27:03.106 [TX_MCU] G 115 90 | send_seq=131 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.112 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=491
+2026-12-18 20:27:03.167 [TX_MCU] G 115 90 | send_seq=132 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.175 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=492
+2026-12-18 20:27:03.230 [TX_MCU] G 115 90 | send_seq=133 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.237 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=493
+2026-12-18 20:27:03.284 [MCU_RX] STATE,t=222200,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=493,rxerr=0,txdrop=0
+2026-12-18 20:27:03.292 [TX_MCU] G 115 90 | send_seq=134 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.299 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=494
+2026-12-18 20:27:03.370 [TX_MCU] G 115 90 | send_seq=135 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.377 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=495
+2026-12-18 20:27:03.431 [TX_MCU] G 115 90 | send_seq=136 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.439 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=496
+2026-12-18 20:27:03.484 [MCU_RX] STATE,t=222400,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=496,rxerr=0,txdrop=0
+2026-12-18 20:27:03.492 [TX_MCU] G 115 90 | send_seq=137 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.500 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=497
+2026-12-18 20:27:03.571 [TX_MCU] G 115 90 | send_seq=138 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.578 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=498
+2026-12-18 20:27:03.635 [TX_MCU] G 115 90 | send_seq=139 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.656 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=499
+2026-12-18 20:27:03.688 [MCU_RX] STATE,t=222600,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=499,rxerr=0,txdrop=0
+2026-12-18 20:27:03.697 [TX_MCU] G 115 90 | send_seq=140 estimated_yaw_deg=+25.364 servo_target_deg=115.364
+2026-12-18 20:27:03.704 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=500
+2026-12-18 20:27:03.759 [TX_MCU] G 116 90 | send_seq=141 estimated_yaw_deg=+26.326 servo_target_deg=116.326
+2026-12-18 20:27:03.766 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=501
+2026-12-18 20:27:03.837 [TX_MCU] G 115 90 | send_seq=142 estimated_yaw_deg=+24.952 servo_target_deg=114.952
+2026-12-18 20:27:03.844 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=502
+2026-12-18 20:27:03.892 [MCU_RX] STATE,t=222800,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=502,rxerr=0,txdrop=0
+2026-12-18 20:27:03.901 [TX_MCU] G 92 90 | send_seq=143 estimated_yaw_deg=+1.759 servo_target_deg=91.759
+2026-12-18 20:27:03.907 [MCU_RX] ACK,cmd=G,target_mdeg=92000,max_speed_dps=300,rxok=503
+2026-12-18 20:27:03.963 [TX_MCU] G 78 90 | send_seq=144 estimated_yaw_deg=-12.419 servo_target_deg=77.581
+2026-12-18 20:27:03.969 [MCU_RX] ACK,cmd=G,target_mdeg=78000,max_speed_dps=300,rxok=504
+2026-12-18 20:27:04.039 [TX_MCU] G 74 90 | send_seq=145 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.046 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=505
+2026-12-18 20:27:04.093 [MCU_RX] STATE,t=223000,pos=83930,target=74000,vel=-2232,pulse=1433,mode=G,rxok=505,rxerr=0,txdrop=0
+2026-12-18 20:27:04.102 [TX_MCU] G 74 90 | send_seq=146 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.109 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=506
+2026-12-18 20:27:04.164 [TX_MCU] G 74 90 | send_seq=147 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.170 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=507
+2026-12-18 20:27:04.226 [TX_MCU] G 74 90 | send_seq=148 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.233 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=508
+2026-12-18 20:27:04.296 [MCU_RX] STATE,t=223200,pos=74000,target=74000,vel=0,pulse=1322,mode=G,rxok=508,rxerr=0,txdrop=0
+2026-12-18 20:27:04.304 [TX_MCU] G 74 90 | send_seq=149 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.312 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=509
+2026-12-18 20:27:04.367 [TX_MCU] G 74 90 | send_seq=150 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.373 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=510
+2026-12-18 20:27:04.428 [TX_MCU] G 74 90 | send_seq=151 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.449 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=511
+2026-12-18 20:27:04.495 [MCU_RX] STATE,t=223400,pos=74000,target=74000,vel=0,pulse=1322,mode=G,rxok=511,rxerr=0,txdrop=0
+2026-12-18 20:27:04.504 [TX_MCU] G 74 90 | send_seq=152 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.511 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=512
+2026-12-18 20:27:04.566 [TX_MCU] G 74 90 | send_seq=153 estimated_yaw_deg=-16.491 servo_target_deg=73.509
+2026-12-18 20:27:04.587 [MCU_RX] ACK,cmd=G,target_mdeg=74000,max_speed_dps=300,rxok=513
+2026-12-18 20:27:04.628 [TX_MCU] G 72 90 | send_seq=154 estimated_yaw_deg=-17.953 servo_target_deg=72.047
+2026-12-18 20:27:04.648 [MCU_RX] ACK,cmd=G,target_mdeg=72000,max_speed_dps=300,rxok=514
+2026-12-18 20:27:04.694 [MCU_RX] STATE,t=223600,pos=72000,target=72000,vel=0,pulse=1300,mode=G,rxok=514,rxerr=0,txdrop=0
+2026-12-18 20:27:04.703 [TX_MCU] G 67 90 | send_seq=155 estimated_yaw_deg=-22.916 servo_target_deg=67.084
+2026-12-18 20:27:04.710 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=515
+2026-12-18 20:27:04.764 [TX_MCU] G 65 90 | send_seq=156 estimated_yaw_deg=-25.377 servo_target_deg=64.623
+2026-12-18 20:27:04.771 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=516
+2026-12-18 20:27:04.826 [TX_MCU] G 80 90 | send_seq=157 estimated_yaw_deg=-10.093 servo_target_deg=79.907
+2026-12-18 20:27:04.832 [MCU_RX] ACK,cmd=G,target_mdeg=80000,max_speed_dps=300,rxok=517
+2026-12-18 20:27:04.894 [MCU_RX] STATE,t=223800,pos=68000,target=80000,vel=1000,pulse=1256,mode=G,rxok=517,rxerr=0,txdrop=0
+2026-12-18 20:27:04.903 [TX_MCU] G 88 90 | send_seq=158 estimated_yaw_deg=-2.094 servo_target_deg=87.906
+2026-12-18 20:27:04.910 [MCU_RX] ACK,cmd=G,target_mdeg=88000,max_speed_dps=300,rxok=518
+2026-12-18 20:27:04.966 [TX_MCU] G 90 90 | send_seq=159 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:04.973 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=519
+2026-12-18 20:27:05.027 [TX_MCU] G 90 90 | send_seq=160 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.033 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=520
+2026-12-18 20:27:05.096 [MCU_RX] STATE,t=224000,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=520,rxerr=0,txdrop=0
+2026-12-18 20:27:05.105 [TX_MCU] G 90 90 | send_seq=161 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.112 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=521
+2026-12-18 20:27:05.168 [TX_MCU] G 90 90 | send_seq=162 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.175 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=522
+2026-12-18 20:27:05.231 [TX_MCU] G 90 90 | send_seq=163 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.237 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=523
+2026-12-18 20:27:05.285 [MCU_RX] STATE,t=224200,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=523,rxerr=0,txdrop=0
+2026-12-18 20:27:05.293 [TX_MCU] G 90 90 | send_seq=164 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.300 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=524
+2026-12-18 20:27:05.371 [TX_MCU] G 90 90 | send_seq=165 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.378 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=525
+2026-12-18 20:27:05.435 [TX_MCU] G 90 90 | send_seq=166 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.441 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=526
+2026-12-18 20:27:05.487 [MCU_RX] STATE,t=224400,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=526,rxerr=0,txdrop=0
+2026-12-18 20:27:05.496 [TX_MCU] G 90 90 | send_seq=167 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.502 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=527
+2026-12-18 20:27:05.574 [TX_MCU] G 90 90 | send_seq=168 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.581 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=528
+2026-12-18 20:27:05.635 [TX_MCU] G 90 90 | send_seq=169 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.642 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=529
+2026-12-18 20:27:05.689 [MCU_RX] STATE,t=224600,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=529,rxerr=0,txdrop=0
+2026-12-18 20:27:05.697 [TX_MCU] G 90 90 | send_seq=170 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.705 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=530
+2026-12-18 20:27:05.759 [TX_MCU] G 90 90 | send_seq=171 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.766 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=531
+2026-12-18 20:27:05.836 [TX_MCU] G 90 90 | send_seq=172 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.843 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=532
+2026-12-18 20:27:05.889 [MCU_RX] STATE,t=224800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=532,rxerr=0,txdrop=0
+2026-12-18 20:27:05.898 [TX_MCU] G 90 90 | send_seq=173 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.904 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=533
+2026-12-18 20:27:05.959 [TX_MCU] G 90 90 | send_seq=174 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:05.966 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=534
+2026-12-18 20:27:06.036 [TX_MCU] G 90 90 | send_seq=175 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.044 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=535
+2026-12-18 20:27:06.090 [MCU_RX] STATE,t=225000,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=535,rxerr=0,txdrop=0
+2026-12-18 20:27:06.099 [TX_MCU] G 90 90 | send_seq=176 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.106 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=536
+2026-12-18 20:27:06.161 [TX_MCU] G 90 90 | send_seq=177 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.168 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=537
+2026-12-18 20:27:06.239 [TX_MCU] G 90 90 | send_seq=178 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.246 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=538
+2026-12-18 20:27:06.291 [MCU_RX] STATE,t=225200,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=538,rxerr=0,txdrop=0
+2026-12-18 20:27:06.299 [TX_MCU] G 90 90 | send_seq=179 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.306 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=539
+2026-12-18 20:27:06.361 [TX_MCU] G 90 90 | send_seq=180 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.368 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=540
+2026-12-18 20:27:06.438 [TX_MCU] G 90 90 | send_seq=181 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.445 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=541
+2026-12-18 20:27:06.491 [MCU_RX] STATE,t=225400,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=541,rxerr=0,txdrop=0
+2026-12-18 20:27:06.499 [TX_MCU] G 90 90 | send_seq=182 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.507 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=542
+2026-12-18 20:27:06.562 [TX_MCU] G 90 90 | send_seq=183 estimated_yaw_deg=-0.000 servo_target_deg=90.000
+2026-12-18 20:27:06.568 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=543
+2026-12-18 20:27:06.639 [TX_MCU] G 64 90 | send_seq=184 estimated_yaw_deg=-26.498 servo_target_deg=63.502
+2026-12-18 20:27:06.645 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=544
+2026-12-18 20:27:06.691 [MCU_RX] STATE,t=225600,pos=88000,target=64000,vel=-800,pulse=1478,mode=G,rxok=544,rxerr=0,txdrop=0
+2026-12-18 20:27:06.700 [TX_MCU] G 95 90 | send_seq=185 estimated_yaw_deg=+5.180 servo_target_deg=95.180
+2026-12-18 20:27:06.706 [MCU_RX] ACK,cmd=G,target_mdeg=95000,max_speed_dps=300,rxok=545
+2026-12-18 20:27:06.763 [TX_MCU] G 96 90 | send_seq=186 estimated_yaw_deg=+6.108 servo_target_deg=96.108
+2026-12-18 20:27:06.783 [MCU_RX] ACK,cmd=G,target_mdeg=96000,max_speed_dps=300,rxok=546
+2026-12-18 20:27:06.840 [TX_MCU] G 97 90 | send_seq=187 estimated_yaw_deg=+7.389 servo_target_deg=97.389
+2026-12-18 20:27:06.846 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=547
+2026-12-18 20:27:06.893 [MCU_RX] STATE,t=225800,pos=95492,target=97000,vel=1073,pulse=1561,mode=G,rxok=547,rxerr=0,txdrop=0
+2026-12-18 20:27:06.902 [TX_MCU] G 99 90 | send_seq=188 estimated_yaw_deg=+8.799 servo_target_deg=98.799
+2026-12-18 20:27:06.909 [MCU_RX] ACK,cmd=G,target_mdeg=99000,max_speed_dps=300,rxok=548
+2026-12-18 20:27:06.965 [TX_MCU] G 100 90 | send_seq=189 estimated_yaw_deg=+10.176 servo_target_deg=100.176
+2026-12-18 20:27:06.972 [MCU_RX] ACK,cmd=G,target_mdeg=100000,max_speed_dps=300,rxok=549
+2026-12-18 20:27:07.027 [TX_MCU] G 101 90 | send_seq=190 estimated_yaw_deg=+11.436 servo_target_deg=101.436
+2026-12-18 20:27:07.034 [MCU_RX] ACK,cmd=G,target_mdeg=101000,max_speed_dps=300,rxok=550
+2026-12-18 20:27:07.096 [MCU_RX] STATE,t=226000,pos=101000,target=101000,vel=0,pulse=1622,mode=G,rxok=550,rxerr=0,txdrop=0
+2026-12-18 20:27:07.105 [TX_MCU] G 103 90 | send_seq=191 estimated_yaw_deg=+12.724 servo_target_deg=102.724
+2026-12-18 20:27:07.112 [MCU_RX] ACK,cmd=G,target_mdeg=103000,max_speed_dps=300,rxok=551
+2026-12-18 20:27:07.169 [TX_MCU] G 104 90 | send_seq=192 estimated_yaw_deg=+13.788 servo_target_deg=103.788
+2026-12-18 20:27:07.191 [MCU_RX] ACK,cmd=G,target_mdeg=104000,max_speed_dps=300,rxok=552
+2026-12-18 20:27:07.232 [TX_MCU] G 105 90 | send_seq=193 estimated_yaw_deg=+14.894 servo_target_deg=104.894
+2026-12-18 20:27:07.239 [MCU_RX] ACK,cmd=G,target_mdeg=105000,max_speed_dps=300,rxok=553
+2026-12-18 20:27:07.284 [MCU_RX] STATE,t=226200,pos=105000,target=105000,vel=0,pulse=1667,mode=G,rxok=553,rxerr=0,txdrop=0
+2026-12-18 20:27:07.293 [TX_MCU] G 106 90 | send_seq=194 estimated_yaw_deg=+16.259 servo_target_deg=106.259
+2026-12-18 20:27:07.315 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=554
+2026-12-18 20:27:07.371 [TX_MCU] G 107 90 | send_seq=195 estimated_yaw_deg=+17.329 servo_target_deg=107.329
+2026-12-18 20:27:07.391 [MCU_RX] ACK,cmd=G,target_mdeg=107000,max_speed_dps=300,rxok=555
+2026-12-18 20:27:07.431 [TX_MCU] G 108 90 | send_seq=196 estimated_yaw_deg=+18.402 servo_target_deg=108.402
+2026-12-18 20:27:07.438 [MCU_RX] ACK,cmd=G,target_mdeg=108000,max_speed_dps=300,rxok=556
+2026-12-18 20:27:07.484 [MCU_RX] STATE,t=226400,pos=108000,target=108000,vel=0,pulse=1700,mode=G,rxok=556,rxerr=0,txdrop=0
+2026-12-18 20:27:07.492 [TX_MCU] G 110 90 | send_seq=197 estimated_yaw_deg=+19.608 servo_target_deg=109.608
+2026-12-18 20:27:07.499 [MCU_RX] ACK,cmd=G,target_mdeg=110000,max_speed_dps=300,rxok=557
+2026-12-18 20:27:07.570 [TX_MCU] G 110 90 | send_seq=198 estimated_yaw_deg=+20.468 servo_target_deg=110.468
+2026-12-18 20:27:07.576 [MCU_RX] ACK,cmd=G,target_mdeg=110000,max_speed_dps=300,rxok=558
+2026-12-18 20:27:07.632 [TX_MCU] G 111 90 | send_seq=199 estimated_yaw_deg=+20.855 servo_target_deg=110.855
+2026-12-18 20:27:07.638 [MCU_RX] ACK,cmd=G,target_mdeg=111000,max_speed_dps=300,rxok=559
+2026-12-18 20:27:07.685 [MCU_RX] STATE,t=226600,pos=111000,target=111000,vel=0,pulse=1733,mode=G,rxok=559,rxerr=0,txdrop=0
+2026-12-18 20:27:07.694 [TX_MCU] G 112 90 | send_seq=200 estimated_yaw_deg=+21.589 servo_target_deg=111.589
+2026-12-18 20:27:07.701 [MCU_RX] ACK,cmd=G,target_mdeg=112000,max_speed_dps=300,rxok=560
+2026-12-18 20:27:07.771 [TX_MCU] G 112 90 | send_seq=201 estimated_yaw_deg=+22.424 servo_target_deg=112.424
+2026-12-18 20:27:07.792 [MCU_RX] ACK,cmd=G,target_mdeg=112000,max_speed_dps=300,rxok=561
+2026-12-18 20:27:07.832 [TX_MCU] G 113 90 | send_seq=202 estimated_yaw_deg=+23.102 servo_target_deg=113.102
+2026-12-18 20:27:07.839 [MCU_RX] ACK,cmd=G,target_mdeg=113000,max_speed_dps=300,rxok=562
+2026-12-18 20:27:07.885 [MCU_RX] STATE,t=226800,pos=113000,target=113000,vel=0,pulse=1756,mode=G,rxok=562,rxerr=0,txdrop=0
+2026-12-18 20:27:07.894 [TX_MCU] G 115 90 | send_seq=203 estimated_yaw_deg=+24.579 servo_target_deg=114.579
+2026-12-18 20:27:07.915 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=563
+2026-12-18 20:27:07.968 [TX_MCU] G 115 90 | send_seq=204 estimated_yaw_deg=+24.579 servo_target_deg=114.579
+2026-12-18 20:27:07.977 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=564
+2026-12-18 20:27:08.032 [TX_MCU] G 115 90 | send_seq=205 estimated_yaw_deg=+24.579 servo_target_deg=114.579
+2026-12-18 20:27:08.039 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=565
+2026-12-18 20:27:08.085 [MCU_RX] STATE,t=227000,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=565,rxerr=0,txdrop=0
+2026-12-18 20:27:08.093 [TX_MCU] G 115 90 | send_seq=206 estimated_yaw_deg=+24.579 servo_target_deg=114.579
+2026-12-18 20:27:08.100 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=566
+2026-12-18 20:27:08.171 [TX_MCU] G 106 90 | send_seq=207 estimated_yaw_deg=+16.388 servo_target_deg=106.388
+2026-12-18 20:27:08.177 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=567
+2026-12-18 20:27:08.233 [TX_MCU] G 105 90 | send_seq=208 estimated_yaw_deg=+14.684 servo_target_deg=104.684
+2026-12-18 20:27:08.239 [MCU_RX] ACK,cmd=G,target_mdeg=105000,max_speed_dps=300,rxok=568
+2026-12-18 20:27:08.284 [MCU_RX] STATE,t=227200,pos=105303,target=105000,vel=-728,pulse=1670,mode=G,rxok=568,rxerr=0,txdrop=0
+2026-12-18 20:27:08.293 [TX_MCU] G 104 90 | send_seq=209 estimated_yaw_deg=+13.548 servo_target_deg=103.548
+2026-12-18 20:27:08.299 [MCU_RX] ACK,cmd=G,target_mdeg=104000,max_speed_dps=300,rxok=569
+2026-12-18 20:27:08.371 [TX_MCU] G 102 90 | send_seq=210 estimated_yaw_deg=+12.302 servo_target_deg=102.302
+2026-12-18 20:27:08.393 [MCU_RX] ACK,cmd=G,target_mdeg=102000,max_speed_dps=300,rxok=570
+2026-12-18 20:27:08.433 [TX_MCU] G 101 90 | send_seq=211 estimated_yaw_deg=+11.014 servo_target_deg=101.014
+2026-12-18 20:27:08.440 [MCU_RX] ACK,cmd=G,target_mdeg=101000,max_speed_dps=300,rxok=571
+2026-12-18 20:27:08.486 [MCU_RX] STATE,t=227400,pos=101000,target=101000,vel=0,pulse=1622,mode=G,rxok=571,rxerr=0,txdrop=0
+2026-12-18 20:27:08.495 [TX_MCU] G 100 90 | send_seq=212 estimated_yaw_deg=+10.493 servo_target_deg=100.493
+2026-12-18 20:27:08.502 [MCU_RX] ACK,cmd=G,target_mdeg=100000,max_speed_dps=300,rxok=572
+2026-12-18 20:27:08.572 [TX_MCU] G 98 90 | send_seq=213 estimated_yaw_deg=+8.289 servo_target_deg=98.289
+2026-12-18 20:27:08.579 [MCU_RX] ACK,cmd=G,target_mdeg=98000,max_speed_dps=300,rxok=573
+2026-12-18 20:27:08.635 [TX_MCU] G 98 90 | send_seq=214 estimated_yaw_deg=+7.678 servo_target_deg=97.678
+2026-12-18 20:27:08.642 [MCU_RX] ACK,cmd=G,target_mdeg=98000,max_speed_dps=300,rxok=574
+2026-12-18 20:27:08.688 [MCU_RX] STATE,t=227600,pos=98000,target=98000,vel=0,pulse=1589,mode=G,rxok=574,rxerr=0,txdrop=0
+2026-12-18 20:27:08.697 [TX_MCU] G 98 90 | send_seq=215 estimated_yaw_deg=+7.678 servo_target_deg=97.678
+2026-12-18 20:27:08.704 [MCU_RX] ACK,cmd=G,target_mdeg=98000,max_speed_dps=300,rxok=575
+2026-12-18 20:27:08.774 [TX_MCU] G 95 90 | send_seq=216 estimated_yaw_deg=+4.572 servo_target_deg=94.572
+2026-12-18 20:27:08.780 [MCU_RX] ACK,cmd=G,target_mdeg=95000,max_speed_dps=300,rxok=576
+2026-12-18 20:27:08.835 [TX_MCU] G 95 90 | send_seq=217 estimated_yaw_deg=+4.572 servo_target_deg=94.572
+2026-12-18 20:27:08.842 [MCU_RX] ACK,cmd=G,target_mdeg=95000,max_speed_dps=300,rxok=577
+2026-12-18 20:27:08.889 [MCU_RX] STATE,t=227800,pos=95000,target=95000,vel=0,pulse=1556,mode=G,rxok=577,rxerr=0,txdrop=0
+2026-12-18 20:27:08.898 [TX_MCU] G 79 90 | send_seq=218 estimated_yaw_deg=-11.497 servo_target_deg=78.503
+2026-12-18 20:27:08.904 [MCU_RX] ACK,cmd=G,target_mdeg=79000,max_speed_dps=300,rxok=578
+2026-12-18 20:27:08.974 [TX_MCU] G 79 90 | send_seq=219 estimated_yaw_deg=-11.497 servo_target_deg=78.503
+2026-12-18 20:27:08.995 [MCU_RX] ACK,cmd=G,target_mdeg=79000,max_speed_dps=300,rxok=579
+2026-12-18 20:27:09.035 [TX_MCU] G 66 90 | send_seq=220 estimated_yaw_deg=-24.157 servo_target_deg=65.843
+2026-12-18 20:27:09.042 [MCU_RX] ACK,cmd=G,target_mdeg=66000,max_speed_dps=300,rxok=580
+2026-12-18 20:27:09.088 [MCU_RX] STATE,t=228000,pos=74143,target=66000,vel=-1673,pulse=1324,mode=G,rxok=580,rxerr=0,txdrop=0
+2026-12-18 20:27:09.097 [TX_MCU] G 64 90 | send_seq=221 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.118 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=581
+2026-12-18 20:27:09.175 [TX_MCU] G 64 90 | send_seq=222 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.181 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=582
+2026-12-18 20:27:09.238 [TX_MCU] G 64 90 | send_seq=223 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.244 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=583
+2026-12-18 20:27:09.290 [MCU_RX] STATE,t=228200,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=583,rxerr=0,txdrop=0
+2026-12-18 20:27:09.298 [TX_MCU] G 64 90 | send_seq=224 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.305 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=584
+2026-12-18 20:27:09.361 [TX_MCU] G 64 90 | send_seq=225 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.383 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=585
+2026-12-18 20:27:09.439 [TX_MCU] G 64 90 | send_seq=226 estimated_yaw_deg=-26.128 servo_target_deg=63.872
+2026-12-18 20:27:09.445 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=586
+2026-12-18 20:27:09.493 [MCU_RX] STATE,t=228400,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=586,rxerr=0,txdrop=0
+2026-12-18 20:27:09.502 [TX_MCU] G 64 90 | send_seq=227 estimated_yaw_deg=-26.467 servo_target_deg=63.533
+2026-12-18 20:27:09.524 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=587
+2026-12-18 20:27:09.564 [TX_MCU] G 64 90 | send_seq=228 estimated_yaw_deg=-26.329 servo_target_deg=63.671
+2026-12-18 20:27:09.571 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=588
+2026-12-18 20:27:09.625 [TX_MCU] G 64 90 | send_seq=229 estimated_yaw_deg=-26.329 servo_target_deg=63.671
+2026-12-18 20:27:09.632 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=589
+2026-12-18 20:27:09.693 [MCU_RX] STATE,t=228600,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=589,rxerr=0,txdrop=0
+2026-12-18 20:27:09.701 [TX_MCU] G 64 90 | send_seq=230 estimated_yaw_deg=-26.329 servo_target_deg=63.671
+2026-12-18 20:27:09.709 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=590
+2026-12-18 20:27:09.765 [TX_MCU] G 64 90 | send_seq=231 estimated_yaw_deg=-26.329 servo_target_deg=63.671
+2026-12-18 20:27:09.772 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=591
+2026-12-18 20:27:09.827 [TX_MCU] G 64 90 | send_seq=232 estimated_yaw_deg=-26.329 servo_target_deg=63.671
+2026-12-18 20:27:09.834 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=592
+2026-12-18 20:27:09.894 [MCU_RX] STATE,t=228800,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=592,rxerr=0,txdrop=0
+2026-12-18 20:27:09.903 [TX_MCU] G 79 90 | send_seq=233 estimated_yaw_deg=-10.817 servo_target_deg=79.183
+2026-12-18 20:27:09.909 [MCU_RX] ACK,cmd=G,target_mdeg=79000,max_speed_dps=300,rxok=593
+2026-12-18 20:27:09.964 [TX_MCU] G 79 90 | send_seq=234 estimated_yaw_deg=-10.817 servo_target_deg=79.183
+2026-12-18 20:27:09.970 [MCU_RX] ACK,cmd=G,target_mdeg=79000,max_speed_dps=300,rxok=594
+2026-12-18 20:27:10.025 [TX_MCU] G 92 90 | send_seq=235 estimated_yaw_deg=+1.882 servo_target_deg=91.882
+2026-12-18 20:27:10.033 [MCU_RX] ACK,cmd=G,target_mdeg=92000,max_speed_dps=300,rxok=595
+2026-12-18 20:27:10.095 [MCU_RX] STATE,t=229000,pos=85547,target=92000,vel=1819,pulse=1451,mode=G,rxok=595,rxerr=0,txdrop=0
+2026-12-18 20:27:10.106 [TX_MCU] G 97 90 | send_seq=236 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.127 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=596
+2026-12-18 20:27:10.167 [TX_MCU] G 97 90 | send_seq=237 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.173 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=597
+2026-12-18 20:27:10.228 [TX_MCU] G 97 90 | send_seq=238 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.235 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=598
+2026-12-18 20:27:10.281 [MCU_RX] STATE,t=229200,pos=97000,target=97000,vel=0,pulse=1578,mode=G,rxok=598,rxerr=0,txdrop=0
+2026-12-18 20:27:10.305 [TX_MCU] G 97 90 | send_seq=239 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.313 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=599
+2026-12-18 20:27:10.369 [TX_MCU] G 97 90 | send_seq=240 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.375 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=600
+2026-12-18 20:27:10.431 [TX_MCU] G 97 90 | send_seq=241 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.438 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=601
+2026-12-18 20:27:10.484 [MCU_RX] STATE,t=229400,pos=97000,target=97000,vel=0,pulse=1578,mode=G,rxok=601,rxerr=0,txdrop=0
+2026-12-18 20:27:10.494 [TX_MCU] G 97 90 | send_seq=242 estimated_yaw_deg=+6.914 servo_target_deg=96.914
+2026-12-18 20:27:10.515 [MCU_RX] ACK,cmd=G,target_mdeg=97000,max_speed_dps=300,rxok=602
+2026-12-18 20:27:10.570 [TX_MCU] G 106 90 | send_seq=243 estimated_yaw_deg=+15.501 servo_target_deg=105.501
+2026-12-18 20:27:10.592 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=603
+2026-12-18 20:27:10.631 [TX_MCU] G 106 90 | send_seq=244 estimated_yaw_deg=+15.501 servo_target_deg=105.501
+2026-12-18 20:27:10.653 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=604
+2026-12-18 20:27:10.684 [MCU_RX] STATE,t=229600,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=604,rxerr=0,txdrop=0
+2026-12-18 20:27:10.693 [TX_MCU] G 106 90 | send_seq=245 estimated_yaw_deg=+15.501 servo_target_deg=105.501
+2026-12-18 20:27:10.715 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=605
+2026-12-18 20:27:10.770 [TX_MCU] G 106 90 | send_seq=246 estimated_yaw_deg=+15.501 servo_target_deg=105.501
+2026-12-18 20:27:10.792 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=606
+2026-12-18 20:27:10.832 [TX_MCU] G 116 90 | send_seq=247 estimated_yaw_deg=+26.328 servo_target_deg=116.328
+2026-12-18 20:27:10.853 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=607
+2026-12-18 20:27:10.884 [MCU_RX] STATE,t=229800,pos=108000,target=116000,vel=800,pulse=1700,mode=G,rxok=607,rxerr=0,txdrop=0
+2026-12-18 20:27:10.893 [TX_MCU] G 116 90 | send_seq=248 estimated_yaw_deg=+26.328 servo_target_deg=116.328
+2026-12-18 20:27:10.915 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=608
+2026-12-18 20:27:10.970 [TX_MCU] G 116 90 | send_seq=249 estimated_yaw_deg=+26.328 servo_target_deg=116.328
+2026-12-18 20:27:10.991 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=609
+2026-12-18 20:27:11.031 [TX_MCU] G 112 90 | send_seq=250 estimated_yaw_deg=+22.011 servo_target_deg=112.011
+2026-12-18 20:27:11.053 [MCU_RX] ACK,cmd=G,target_mdeg=112000,max_speed_dps=300,rxok=610
+2026-12-18 20:27:11.084 [MCU_RX] STATE,t=230000,pos=113106,target=112000,vel=-894,pulse=1757,mode=G,rxok=610,rxerr=0,txdrop=0
+2026-12-18 20:27:11.092 [TX_MCU] G 111 90 | send_seq=251 estimated_yaw_deg=+21.247 servo_target_deg=111.247
+2026-12-18 20:27:11.099 [MCU_RX] ACK,cmd=G,target_mdeg=111000,max_speed_dps=300,rxok=611
+2026-12-18 20:27:11.171 [TX_MCU] G 110 90 | send_seq=252 estimated_yaw_deg=+20.422 servo_target_deg=110.422
+2026-12-18 20:27:11.193 [MCU_RX] ACK,cmd=G,target_mdeg=110000,max_speed_dps=300,rxok=612
+2026-12-18 20:27:11.231 [TX_MCU] G 110 90 | send_seq=253 estimated_yaw_deg=+19.541 servo_target_deg=109.541
+2026-12-18 20:27:11.238 [MCU_RX] ACK,cmd=G,target_mdeg=110000,max_speed_dps=300,rxok=613
+2026-12-18 20:27:11.285 [MCU_RX] STATE,t=230200,pos=110000,target=110000,vel=0,pulse=1722,mode=G,rxok=613,rxerr=0,txdrop=0
+2026-12-18 20:27:11.293 [TX_MCU] G 109 90 | send_seq=254 estimated_yaw_deg=+19.043 servo_target_deg=109.043
+2026-12-18 20:27:11.300 [MCU_RX] ACK,cmd=G,target_mdeg=109000,max_speed_dps=300,rxok=614
+2026-12-18 20:27:11.372 [TX_MCU] G 108 90 | send_seq=255 estimated_yaw_deg=+17.608 servo_target_deg=107.608
+2026-12-18 20:27:11.393 [MCU_RX] ACK,cmd=G,target_mdeg=108000,max_speed_dps=300,rxok=615
+2026-12-18 20:27:11.431 [TX_MCU] G 108 90 | send_seq=256 estimated_yaw_deg=+17.608 servo_target_deg=107.608
+2026-12-18 20:27:11.438 [MCU_RX] ACK,cmd=G,target_mdeg=108000,max_speed_dps=300,rxok=616
+2026-12-18 20:27:11.485 [MCU_RX] STATE,t=230400,pos=108000,target=108000,vel=0,pulse=1700,mode=G,rxok=616,rxerr=0,txdrop=0
+2026-12-18 20:27:11.495 [TX_MCU] G 106 90 | send_seq=257 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.515 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=617
+2026-12-18 20:27:11.571 [TX_MCU] G 106 90 | send_seq=258 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.578 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=618
+2026-12-18 20:27:11.632 [TX_MCU] G 106 90 | send_seq=259 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.638 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=619
+2026-12-18 20:27:11.684 [MCU_RX] STATE,t=230600,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=619,rxerr=0,txdrop=0
+2026-12-18 20:27:11.693 [TX_MCU] G 106 90 | send_seq=260 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.701 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=620
+2026-12-18 20:27:11.772 [TX_MCU] G 106 90 | send_seq=261 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.779 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=621
+2026-12-18 20:27:11.835 [TX_MCU] G 106 90 | send_seq=262 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.843 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=622
+2026-12-18 20:27:11.890 [MCU_RX] STATE,t=230800,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=622,rxerr=0,txdrop=0
+2026-12-18 20:27:11.899 [TX_MCU] G 106 90 | send_seq=263 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.906 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=623
+2026-12-18 20:27:11.961 [TX_MCU] G 106 90 | send_seq=264 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:11.969 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=624
+2026-12-18 20:27:12.038 [TX_MCU] G 106 90 | send_seq=265 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.045 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=625
+2026-12-18 20:27:12.092 [MCU_RX] STATE,t=231000,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=625,rxerr=0,txdrop=0
+2026-12-18 20:27:12.101 [TX_MCU] G 106 90 | send_seq=266 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.107 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=626
+2026-12-18 20:27:12.163 [TX_MCU] G 106 90 | send_seq=267 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.171 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=627
+2026-12-18 20:27:12.226 [TX_MCU] G 106 90 | send_seq=268 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.233 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=628
+2026-12-18 20:27:12.296 [MCU_RX] STATE,t=231200,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=628,rxerr=0,txdrop=0
+2026-12-18 20:27:12.305 [TX_MCU] G 106 90 | send_seq=269 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.311 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=629
+2026-12-18 20:27:12.367 [TX_MCU] G 106 90 | send_seq=270 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.374 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=630
+2026-12-18 20:27:12.429 [TX_MCU] G 106 90 | send_seq=271 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.436 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=631
+2026-12-18 20:27:12.485 [MCU_RX] STATE,t=231400,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=631,rxerr=0,txdrop=0
+2026-12-18 20:27:12.492 [TX_MCU] G 106 90 | send_seq=272 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.500 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=632
+2026-12-18 20:27:12.571 [TX_MCU] G 106 90 | send_seq=273 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.577 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=633
+2026-12-18 20:27:12.633 [TX_MCU] G 106 90 | send_seq=274 estimated_yaw_deg=+15.970 servo_target_deg=105.970
+2026-12-18 20:27:12.639 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=634
+2026-12-18 20:27:12.686 [MCU_RX] STATE,t=231600,pos=106000,target=106000,vel=0,pulse=1678,mode=G,rxok=634,rxerr=0,txdrop=0
+2026-12-18 20:27:12.695 [TX_MCU] G 69 90 | send_seq=275 estimated_yaw_deg=-21.406 servo_target_deg=68.594
+2026-12-18 20:27:12.702 [MCU_RX] ACK,cmd=G,target_mdeg=69000,max_speed_dps=300,rxok=635
+2026-12-18 20:27:12.771 [TX_MCU] G 68 90 | send_seq=276 estimated_yaw_deg=-21.964 servo_target_deg=68.036
+2026-12-18 20:27:12.778 [MCU_RX] ACK,cmd=G,target_mdeg=68000,max_speed_dps=300,rxok=636
+2026-12-18 20:27:12.833 [TX_MCU] G 67 90 | send_seq=277 estimated_yaw_deg=-23.301 servo_target_deg=66.699
+2026-12-18 20:27:12.854 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=637
+2026-12-18 20:27:12.884 [MCU_RX] STATE,t=231800,pos=75468,target=67000,vel=-2083,pulse=1339,mode=G,rxok=637,rxerr=0,txdrop=0
+2026-12-18 20:27:12.892 [TX_MCU] G 65 90 | send_seq=278 estimated_yaw_deg=-24.528 servo_target_deg=65.472
+2026-12-18 20:27:12.900 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=638
+2026-12-18 20:27:12.970 [TX_MCU] G 65 90 | send_seq=279 estimated_yaw_deg=-25.311 servo_target_deg=64.689
+2026-12-18 20:27:12.978 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=639
+2026-12-18 20:27:13.033 [TX_MCU] G 64 90 | send_seq=280 estimated_yaw_deg=-25.951 servo_target_deg=64.049
+2026-12-18 20:27:13.039 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=640
+2026-12-18 20:27:13.085 [MCU_RX] STATE,t=232000,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=640,rxerr=0,txdrop=0
+2026-12-18 20:27:13.094 [TX_MCU] G 64 90 | send_seq=281 estimated_yaw_deg=-26.376 servo_target_deg=63.624
+2026-12-18 20:27:13.100 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=641
+2026-12-18 20:27:13.173 [TX_MCU] G 63 90 | send_seq=282 estimated_yaw_deg=-26.556 servo_target_deg=63.444
+2026-12-18 20:27:13.180 [MCU_RX] ACK,cmd=G,target_mdeg=63000,max_speed_dps=300,rxok=642
+2026-12-18 20:27:13.236 [TX_MCU] G 64 90 | send_seq=283 estimated_yaw_deg=-26.496 servo_target_deg=63.504
+2026-12-18 20:27:13.258 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=643
+2026-12-18 20:27:13.289 [MCU_RX] STATE,t=232200,pos=64000,target=64000,vel=0,pulse=1211,mode=G,rxok=643,rxerr=0,txdrop=0
+2026-12-18 20:27:13.297 [TX_MCU] G 64 90 | send_seq=284 estimated_yaw_deg=-26.245 servo_target_deg=63.755
+2026-12-18 20:27:13.305 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=644
+2026-12-18 20:27:13.361 [TX_MCU] G 64 90 | send_seq=285 estimated_yaw_deg=-25.815 servo_target_deg=64.185
+2026-12-18 20:27:13.383 [MCU_RX] ACK,cmd=G,target_mdeg=64000,max_speed_dps=300,rxok=645
+2026-12-18 20:27:13.439 [TX_MCU] G 65 90 | send_seq=286 estimated_yaw_deg=-25.034 servo_target_deg=64.966
+2026-12-18 20:27:13.445 [MCU_RX] ACK,cmd=G,target_mdeg=65000,max_speed_dps=300,rxok=646
+2026-12-18 20:27:13.491 [MCU_RX] STATE,t=232400,pos=65000,target=65000,vel=0,pulse=1222,mode=G,rxok=646,rxerr=0,txdrop=0
+2026-12-18 20:27:13.500 [TX_MCU] G 66 90 | send_seq=287 estimated_yaw_deg=-24.225 servo_target_deg=65.775
+2026-12-18 20:27:13.506 [MCU_RX] ACK,cmd=G,target_mdeg=66000,max_speed_dps=300,rxok=647
+2026-12-18 20:27:13.562 [TX_MCU] G 67 90 | send_seq=288 estimated_yaw_deg=-23.311 servo_target_deg=66.689
+2026-12-18 20:27:13.569 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=648
+2026-12-18 20:27:13.640 [TX_MCU] G 68 90 | send_seq=289 estimated_yaw_deg=-21.882 servo_target_deg=68.118
+2026-12-18 20:27:13.661 [MCU_RX] ACK,cmd=G,target_mdeg=68000,max_speed_dps=300,rxok=649
+2026-12-18 20:27:13.692 [MCU_RX] STATE,t=232600,pos=68000,target=68000,vel=0,pulse=1256,mode=G,rxok=649,rxerr=0,txdrop=0
+2026-12-18 20:27:13.701 [TX_MCU] G 69 90 | send_seq=290 estimated_yaw_deg=-20.536 servo_target_deg=69.464
+2026-12-18 20:27:13.722 [MCU_RX] ACK,cmd=G,target_mdeg=69000,max_speed_dps=300,rxok=650
+2026-12-18 20:27:13.762 [TX_MCU] G 71 90 | send_seq=291 estimated_yaw_deg=-18.977 servo_target_deg=71.023
+2026-12-18 20:27:13.770 [MCU_RX] ACK,cmd=G,target_mdeg=71000,max_speed_dps=300,rxok=651
+2026-12-18 20:27:13.825 [TX_MCU] G 72 90 | send_seq=292 estimated_yaw_deg=-17.722 servo_target_deg=72.278
+2026-12-18 20:27:13.833 [MCU_RX] ACK,cmd=G,target_mdeg=72000,max_speed_dps=300,rxok=652
+2026-12-18 20:27:13.880 [MCU_RX] STATE,t=232800,pos=72000,target=72000,vel=0,pulse=1300,mode=G,rxok=652,rxerr=0,txdrop=0
+2026-12-18 20:27:13.904 [TX_MCU] G 72 90 | send_seq=293 estimated_yaw_deg=-18.107 servo_target_deg=71.893
+2026-12-18 20:27:13.910 [MCU_RX] ACK,cmd=G,target_mdeg=72000,max_speed_dps=300,rxok=653
+2026-12-18 20:27:13.965 [TX_MCU] G 70 90 | send_seq=294 estimated_yaw_deg=-20.158 servo_target_deg=69.842
+2026-12-18 20:27:13.972 [MCU_RX] ACK,cmd=G,target_mdeg=70000,max_speed_dps=300,rxok=654
+2026-12-18 20:27:14.027 [TX_MCU] G 70 90 | send_seq=295 estimated_yaw_deg=-20.158 servo_target_deg=69.842
+2026-12-18 20:27:14.034 [MCU_RX] ACK,cmd=G,target_mdeg=70000,max_speed_dps=300,rxok=655
+2026-12-18 20:27:14.096 [MCU_RX] STATE,t=233000,pos=70000,target=70000,vel=0,pulse=1278,mode=G,rxok=655,rxerr=0,txdrop=0
+2026-12-18 20:27:14.104 [TX_MCU] G 73 90 | send_seq=296 estimated_yaw_deg=-17.104 servo_target_deg=72.896
+2026-12-18 20:27:14.111 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=656
+2026-12-18 20:27:14.167 [TX_MCU] G 73 90 | send_seq=297 estimated_yaw_deg=-17.104 servo_target_deg=72.896
+2026-12-18 20:27:14.174 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=657
+2026-12-18 20:27:14.230 [TX_MCU] G 73 90 | send_seq=298 estimated_yaw_deg=-17.104 servo_target_deg=72.896
+2026-12-18 20:27:14.236 [MCU_RX] ACK,cmd=G,target_mdeg=73000,max_speed_dps=300,rxok=658
+2026-12-18 20:27:14.282 [MCU_RX] STATE,t=233200,pos=73000,target=73000,vel=0,pulse=1311,mode=G,rxok=658,rxerr=0,txdrop=0
+2026-12-18 20:27:14.306 [TX_MCU] G 80 90 | send_seq=299 estimated_yaw_deg=-9.546 servo_target_deg=80.454
+2026-12-18 20:27:14.312 [MCU_RX] ACK,cmd=G,target_mdeg=80000,max_speed_dps=300,rxok=659
+2026-12-18 20:27:14.369 [TX_MCU] G 79 90 | send_seq=300 estimated_yaw_deg=-10.886 servo_target_deg=79.114
+2026-12-18 20:27:14.388 [MCU_RX] ACK,cmd=G,target_mdeg=79000,max_speed_dps=300,rxok=660
+2026-12-18 20:27:14.428 [TX_MCU] G 114 90 | send_seq=301 estimated_yaw_deg=+24.095 servo_target_deg=114.095
+2026-12-18 20:27:14.435 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=661
+2026-12-18 20:27:14.480 [MCU_RX] STATE,t=233400,pos=82000,target=114000,vel=1000,pulse=1411,mode=G,rxok=661,rxerr=0,txdrop=0
+2026-12-18 20:27:14.505 [TX_MCU] G 78 90 | send_seq=302 estimated_yaw_deg=-12.364 servo_target_deg=77.636
+2026-12-18 20:27:14.512 [MCU_RX] ACK,cmd=G,target_mdeg=78000,max_speed_dps=300,rxok=662
+2026-12-18 20:27:14.571 [TX_MCU] G 77 90 | send_seq=303 estimated_yaw_deg=-12.961 servo_target_deg=77.039
+2026-12-18 20:27:14.591 [MCU_RX] ACK,cmd=G,target_mdeg=77000,max_speed_dps=300,rxok=663
+2026-12-18 20:27:14.631 [TX_MCU] G 77 90 | send_seq=304 estimated_yaw_deg=-12.961 servo_target_deg=77.039
+2026-12-18 20:27:14.638 [MCU_RX] ACK,cmd=G,target_mdeg=77000,max_speed_dps=300,rxok=664
+2026-12-18 20:27:14.685 [MCU_RX] STATE,t=233600,pos=82857,target=77000,vel=-1743,pulse=1421,mode=G,rxok=664,rxerr=0,txdrop=0
+2026-12-18 20:27:14.694 [TX_MCU] G 77 90 | send_seq=305 estimated_yaw_deg=-12.961 servo_target_deg=77.039
+2026-12-18 20:27:14.701 [MCU_RX] ACK,cmd=G,target_mdeg=77000,max_speed_dps=300,rxok=665
+2026-12-18 20:27:14.769 [TX_MCU] G 76 90 | send_seq=306 estimated_yaw_deg=-14.470 servo_target_deg=75.530
+2026-12-18 20:27:14.776 [MCU_RX] ACK,cmd=G,target_mdeg=76000,max_speed_dps=300,rxok=666
+2026-12-18 20:27:14.832 [TX_MCU] G 76 90 | send_seq=307 estimated_yaw_deg=-14.470 servo_target_deg=75.530
+2026-12-18 20:27:14.838 [MCU_RX] ACK,cmd=G,target_mdeg=76000,max_speed_dps=300,rxok=667
+2026-12-18 20:27:14.884 [MCU_RX] STATE,t=233800,pos=76000,target=76000,vel=0,pulse=1344,mode=G,rxok=667,rxerr=0,txdrop=0
+2026-12-18 20:27:14.893 [TX_MCU] G 76 90 | send_seq=308 estimated_yaw_deg=-14.470 servo_target_deg=75.530
+2026-12-18 20:27:14.899 [MCU_RX] ACK,cmd=G,target_mdeg=76000,max_speed_dps=300,rxok=668
+2026-12-18 20:27:14.972 [TX_MCU] G 76 90 | send_seq=309 estimated_yaw_deg=-14.470 servo_target_deg=75.530
+2026-12-18 20:27:14.978 [MCU_RX] ACK,cmd=G,target_mdeg=76000,max_speed_dps=300,rxok=669
+2026-12-18 20:27:15.035 [TX_MCU] G 117 90 | send_seq=310 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.057 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=670
+2026-12-18 20:27:15.086 [MCU_RX] STATE,t=234000,pos=78000,target=117000,vel=800,pulse=1367,mode=G,rxok=670,rxerr=0,txdrop=0
+2026-12-18 20:27:15.094 [TX_MCU] G 117 90 | send_seq=311 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.101 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=671
+2026-12-18 20:27:15.171 [TX_MCU] G 117 90 | send_seq=312 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.177 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=672
+2026-12-18 20:27:15.232 [TX_MCU] G 117 90 | send_seq=313 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.239 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=673
+2026-12-18 20:27:15.286 [MCU_RX] STATE,t=234200,pos=116280,target=117000,vel=1028,pulse=1792,mode=G,rxok=673,rxerr=0,txdrop=0
+2026-12-18 20:27:15.296 [TX_MCU] G 117 90 | send_seq=314 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.302 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=674
+2026-12-18 20:27:15.373 [TX_MCU] G 117 90 | send_seq=315 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.379 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=675
+2026-12-18 20:27:15.434 [TX_MCU] G 117 90 | send_seq=316 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.441 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=676
+2026-12-18 20:27:15.487 [MCU_RX] STATE,t=234400,pos=117000,target=117000,vel=0,pulse=1800,mode=G,rxok=676,rxerr=0,txdrop=0
+2026-12-18 20:27:15.496 [TX_MCU] G 117 90 | send_seq=317 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.503 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=677
+2026-12-18 20:27:15.572 [TX_MCU] G 117 90 | send_seq=318 estimated_yaw_deg=+26.533 servo_target_deg=116.533
+2026-12-18 20:27:15.579 [MCU_RX] ACK,cmd=G,target_mdeg=117000,max_speed_dps=300,rxok=678
+2026-12-18 20:27:15.634 [TX_MCU] G 116 90 | send_seq=319 estimated_yaw_deg=+26.487 servo_target_deg=116.487
+2026-12-18 20:27:15.642 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=679
+2026-12-18 20:27:15.689 [MCU_RX] STATE,t=234600,pos=116000,target=116000,vel=0,pulse=1789,mode=G,rxok=679,rxerr=0,txdrop=0
+2026-12-18 20:27:15.698 [TX_MCU] G 116 90 | send_seq=320 estimated_yaw_deg=+26.487 servo_target_deg=116.487
+2026-12-18 20:27:15.719 [MCU_RX] ACK,cmd=G,target_mdeg=116000,max_speed_dps=300,rxok=680
+2026-12-18 20:27:15.759 [TX_MCU] G 114 90 | send_seq=321 estimated_yaw_deg=+24.453 servo_target_deg=114.453
+2026-12-18 20:27:15.766 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=681
+2026-12-18 20:27:15.838 [TX_MCU] G 114 90 | send_seq=322 estimated_yaw_deg=+24.453 servo_target_deg=114.453
+2026-12-18 20:27:15.845 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=682
+2026-12-18 20:27:15.891 [MCU_RX] STATE,t=234800,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=682,rxerr=0,txdrop=0
+2026-12-18 20:27:15.900 [TX_MCU] G 114 90 | send_seq=323 estimated_yaw_deg=+24.135 servo_target_deg=114.135
+2026-12-18 20:27:15.907 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=683
+2026-12-18 20:27:15.961 [TX_MCU] G 114 90 | send_seq=324 estimated_yaw_deg=+24.135 servo_target_deg=114.135
+2026-12-18 20:27:15.968 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=684
+2026-12-18 20:27:16.039 [TX_MCU] G 82 90 | send_seq=325 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.046 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=685
+2026-12-18 20:27:16.093 [MCU_RX] STATE,t=235000,pos=112000,target=82000,vel=-800,pulse=1744,mode=G,rxok=685,rxerr=0,txdrop=0
+2026-12-18 20:27:16.102 [TX_MCU] G 82 90 | send_seq=326 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.109 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=686
+2026-12-18 20:27:16.163 [TX_MCU] G 82 90 | send_seq=327 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.184 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=687
+2026-12-18 20:27:16.240 [TX_MCU] G 82 90 | send_seq=328 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.262 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=688
+2026-12-18 20:27:16.293 [MCU_RX] STATE,t=235200,pos=82000,target=82000,vel=0,pulse=1411,mode=G,rxok=688,rxerr=0,txdrop=0
+2026-12-18 20:27:16.302 [TX_MCU] G 82 90 | send_seq=329 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.308 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=689
+2026-12-18 20:27:16.365 [TX_MCU] G 82 90 | send_seq=330 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.386 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=690
+2026-12-18 20:27:16.426 [TX_MCU] G 82 90 | send_seq=331 estimated_yaw_deg=-7.678 servo_target_deg=82.322
+2026-12-18 20:27:16.433 [MCU_RX] ACK,cmd=G,target_mdeg=82000,max_speed_dps=300,rxok=691
+2026-12-18 20:27:16.480 [MCU_RX] STATE,t=235400,pos=82000,target=82000,vel=0,pulse=1411,mode=G,rxok=691,rxerr=0,txdrop=0
+2026-12-18 20:27:16.505 [TX_MCU] G 67 90 | send_seq=332 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.512 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=692
+2026-12-18 20:27:16.568 [TX_MCU] G 67 90 | send_seq=333 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.590 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=693
+2026-12-18 20:27:16.630 [TX_MCU] G 67 90 | send_seq=334 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.638 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=694
+2026-12-18 20:27:16.684 [MCU_RX] STATE,t=235600,pos=67000,target=67000,vel=0,pulse=1244,mode=G,rxok=694,rxerr=0,txdrop=0
+2026-12-18 20:27:16.693 [TX_MCU] G 67 90 | send_seq=335 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.714 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=695
+2026-12-18 20:27:16.769 [TX_MCU] G 67 90 | send_seq=336 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.775 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=696
+2026-12-18 20:27:16.831 [TX_MCU] G 67 90 | send_seq=337 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.837 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=697
+2026-12-18 20:27:16.884 [MCU_RX] STATE,t=235800,pos=67000,target=67000,vel=0,pulse=1244,mode=G,rxok=697,rxerr=0,txdrop=0
+2026-12-18 20:27:16.893 [TX_MCU] G 67 90 | send_seq=338 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.900 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=698
+2026-12-18 20:27:16.970 [TX_MCU] G 67 90 | send_seq=339 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:16.977 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=699
+2026-12-18 20:27:17.032 [TX_MCU] G 67 90 | send_seq=340 estimated_yaw_deg=-22.650 servo_target_deg=67.350
+2026-12-18 20:27:17.039 [MCU_RX] ACK,cmd=G,target_mdeg=67000,max_speed_dps=300,rxok=700
+2026-12-18 20:27:17.086 [MCU_RX] STATE,t=236000,pos=67000,target=67000,vel=0,pulse=1244,mode=G,rxok=700,rxerr=0,txdrop=0
+2026-12-18 20:27:17.094 [TX_MCU] G 114 90 | send_seq=341 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.102 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=701
+2026-12-18 20:27:17.173 [TX_MCU] G 114 90 | send_seq=342 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.181 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=702
+2026-12-18 20:27:17.236 [TX_MCU] G 114 90 | send_seq=343 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.244 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=703
+2026-12-18 20:27:17.290 [MCU_RX] STATE,t=236200,pos=99456,target=114000,vel=2628,pulse=1605,mode=G,rxok=703,rxerr=0,txdrop=0
+2026-12-18 20:27:17.300 [TX_MCU] G 114 90 | send_seq=344 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.322 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=704
+2026-12-18 20:27:17.362 [TX_MCU] G 114 90 | send_seq=345 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.369 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=705
+2026-12-18 20:27:17.439 [TX_MCU] G 114 90 | send_seq=346 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.460 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=706
+2026-12-18 20:27:17.491 [MCU_RX] STATE,t=236400,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=706,rxerr=0,txdrop=0
+2026-12-18 20:27:17.500 [TX_MCU] G 114 90 | send_seq=347 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.522 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=707
+2026-12-18 20:27:17.562 [TX_MCU] G 114 90 | send_seq=348 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.569 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=708
+2026-12-18 20:27:17.640 [TX_MCU] G 114 90 | send_seq=349 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.661 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=709
+2026-12-18 20:27:17.692 [MCU_RX] STATE,t=236600,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=709,rxerr=0,txdrop=0
+2026-12-18 20:27:17.701 [TX_MCU] G 114 90 | send_seq=350 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.723 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=710
+2026-12-18 20:27:17.763 [TX_MCU] G 114 90 | send_seq=351 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.770 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=711
+2026-12-18 20:27:17.840 [TX_MCU] G 114 90 | send_seq=352 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.861 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=712
+2026-12-18 20:27:17.891 [MCU_RX] STATE,t=236800,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=712,rxerr=0,txdrop=0
+2026-12-18 20:27:17.900 [TX_MCU] G 114 90 | send_seq=353 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.907 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=713
+2026-12-18 20:27:17.961 [TX_MCU] G 114 90 | send_seq=354 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:17.969 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=714
+2026-12-18 20:27:18.042 [TX_MCU] G 114 90 | send_seq=355 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:18.063 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=715
+2026-12-18 20:27:18.094 [MCU_RX] STATE,t=237000,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=715,rxerr=0,txdrop=0
+2026-12-18 20:27:18.102 [TX_MCU] G 114 90 | send_seq=356 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:18.109 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=716
+2026-12-18 20:27:18.164 [TX_MCU] G 114 90 | send_seq=357 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:18.186 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=717
+2026-12-18 20:27:18.241 [TX_MCU] G 114 90 | send_seq=358 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:18.247 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=718
+2026-12-18 20:27:18.295 [MCU_RX] STATE,t=237200,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=718,rxerr=0,txdrop=0
+2026-12-18 20:27:18.304 [TX_MCU] G 114 90 | send_seq=359 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+2026-12-18 20:27:18.310 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=719
+2026-12-18 20:27:18.326 [VISION] [VisionBridgeSource] frames=720 valid=430 yaw_range_deg=-26.563..26.563
+2026-12-18 20:27:18.352 [TX_MCU] G 90 90 | shutdown_recenter
+2026-12-18 20:27:18.372 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=720
+2026-12-18 20:27:18.480 [MCU_RX] STATE,t=237400,pos=98722,target=90000,vel=-2078,pulse=1597,mode=G,rxok=720,rxerr=0,txdrop=0
+2026-12-18 20:27:18.694 [MCU_RX] STATE,t=237600,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=720,rxerr=0,txdrop=0
+2026-12-18 20:27:18.881 [MCU_RX] STATE,t=237800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=720,rxerr=0,txdrop=0
+2026-12-18 20:27:19.038 [SUMMARY] vision_frames=720 sent_G=359 missing_deltas=0 mcu_lines=485 ack=360 state=124 pong=1 boot=0 mcu_err=0 unknown=0 rx_failed=0 exit_code=0 log=<BRIDGE_DIR>\logs\debug_20261218_202654_116ms.log

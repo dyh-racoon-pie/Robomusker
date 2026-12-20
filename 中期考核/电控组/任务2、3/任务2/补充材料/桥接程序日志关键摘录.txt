@@ -1,0 +1,50 @@
+桥接程序实板调试日志关键摘录
+来源：桥接程序实板调试日志.log（852行，已去敏归档日志）
+完整记录包含全部时间戳、发送、ACK和STATE；下面只摘关键片段，原始行号见每行开头。
+
+【一、建立串口，PING/PONG验证双向链路，初始静止状态】
+0001 2026-12-18 20:26:54.119 [BRIDGE] COM port opened: COM3 115200 8N1; log=<BRIDGE_DIR>\logs\debug_20261218_202654_116ms.log
+0002 2026-12-18 20:26:54.120 [BRIDGE] angle_source=<PROJECT_ROOT>\x64\Release\OpenCVCourse-.exe
+0003 2026-12-18 20:26:54.130 [BRIDGE] C++ bridge started; servo target=90.0 deg; press Ctrl+C to stop
+0004 2026-12-18 20:26:54.130 [TX_MCU] PING | reverse-link check
+0005 2026-12-18 20:26:54.146 [MCU_RX] PONG,t=213056,rxok=360
+0006 2026-12-18 20:26:54.286 [MCU_RX] STATE,t=213200,pos=90000,target=90000,vel=0,pulse=1500,mode=IDLE,rxok=360,rxerr=0,txdrop=0
+0008 2026-12-18 20:26:54.437 [TX_MCU] G 90 90 | send_seq=1 estimated_yaw_deg=+0.000 servo_target_deg=90.000
+0009 2026-12-18 20:26:54.456 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=361
+
+……
+
+【二、目标增大：桥接逐条发G，STM32逐条确认；STATE显示规划位置、速度、PWM跟随】
+0059 2026-12-18 20:26:55.884 [MCU_RX] STATE,t=214800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=382,rxerr=0,txdrop=0
+0060 2026-12-18 20:26:55.894 [TX_MCU] G 93 90 | send_seq=23 estimated_yaw_deg=+2.652 servo_target_deg=92.652
+0061 2026-12-18 20:26:55.915 [MCU_RX] ACK,cmd=G,target_mdeg=93000,max_speed_dps=300,rxok=383
+0062 2026-12-18 20:26:55.970 [TX_MCU] G 99 90 | send_seq=24 estimated_yaw_deg=+9.307 servo_target_deg=99.307
+0063 2026-12-18 20:26:55.977 [MCU_RX] ACK,cmd=G,target_mdeg=99000,max_speed_dps=300,rxok=384
+0064 2026-12-18 20:26:56.032 [TX_MCU] G 106 90 | send_seq=25 estimated_yaw_deg=+16.071 servo_target_deg=106.071
+0065 2026-12-18 20:26:56.038 [MCU_RX] ACK,cmd=G,target_mdeg=106000,max_speed_dps=300,rxok=385
+0066 2026-12-18 20:26:56.084 [MCU_RX] STATE,t=215000,pos=103974,target=106000,vel=1163,pulse=1655,mode=G,rxok=385,rxerr=0,txdrop=0
+……
+0071 2026-12-18 20:26:56.230 [TX_MCU] G 115 90 | send_seq=28 estimated_yaw_deg=+25.312 servo_target_deg=115.312
+0072 2026-12-18 20:26:56.238 [MCU_RX] ACK,cmd=G,target_mdeg=115000,max_speed_dps=300,rxok=388
+0073 2026-12-18 20:26:56.286 [MCU_RX] STATE,t=215200,pos=115000,target=115000,vel=0,pulse=1778,mode=G,rxok=388,rxerr=0,txdrop=0
+
+……
+
+【三、视觉正常结束，桥接发最后回中命令，STM32确认并回90°】
+0841 2026-12-18 20:27:18.241 [TX_MCU] G 114 90 | send_seq=358 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+0842 2026-12-18 20:27:18.247 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=718
+0843 2026-12-18 20:27:18.295 [MCU_RX] STATE,t=237200,pos=114000,target=114000,vel=0,pulse=1767,mode=G,rxok=718,rxerr=0,txdrop=0
+0844 2026-12-18 20:27:18.304 [TX_MCU] G 114 90 | send_seq=359 estimated_yaw_deg=+23.824 servo_target_deg=113.824
+0845 2026-12-18 20:27:18.310 [MCU_RX] ACK,cmd=G,target_mdeg=114000,max_speed_dps=300,rxok=719
+0846 2026-12-18 20:27:18.326 [VISION] [VisionBridgeSource] frames=720 valid=430 yaw_range_deg=-26.563..26.563
+0847 2026-12-18 20:27:18.352 [TX_MCU] G 90 90 | shutdown_recenter
+0848 2026-12-18 20:27:18.372 [MCU_RX] ACK,cmd=G,target_mdeg=90000,max_speed_dps=300,rxok=720
+0849 2026-12-18 20:27:18.480 [MCU_RX] STATE,t=237400,pos=98722,target=90000,vel=-2078,pulse=1597,mode=G,rxok=720,rxerr=0,txdrop=0
+0850 2026-12-18 20:27:18.694 [MCU_RX] STATE,t=237600,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=720,rxerr=0,txdrop=0
+0851 2026-12-18 20:27:18.881 [MCU_RX] STATE,t=237800,pos=90000,target=90000,vel=0,pulse=1500,mode=G,rxok=720,rxerr=0,txdrop=0
+0852 2026-12-18 20:27:19.038 [SUMMARY] vision_frames=720 sent_G=359 missing_deltas=0 mcu_lines=485 ack=360 state=124 pong=1 boot=0 mcu_err=0 unknown=0 rx_failed=0 exit_code=0 log=<BRIDGE_DIR>\logs\debug_20261218_202654_116ms.log
+
+【统计】
+完整日志852行：TX_G 360条（正常359＋退出回中1）、G ACK 360条、STATE 124条、PONG 1条。
+360条G的目标与速度上限逐条对应；normal发送missing_deltas=0；所有STATE rxerr=0、txdrop=0；桥接rx_failed=0、mcu_err=0、unknown=0、exit_code=0。
+STATE里的pos和pulse是STM32规划位置与PWM指令，并非编码器实测。

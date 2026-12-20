@@ -1,0 +1,21 @@
+任务2 桥接程序实板调试日志校验
+
+原始日志（项目留档，未修改）：
+  文件名：telemetry_success.log
+  行数：852
+  字节数：86238
+  SHA-256：a361649aad2cde8932ce4a826cf4c86436a120efff03d88d8f554eac1abc98ce
+
+归档日志：
+  文件名：桥接程序实板调试日志.log
+  行数：852
+  字节数：86103
+  SHA-256：628f00d1f3ad928bd9f17f7b7c9551f966c7dd63b3d11929bc3c5bcd160541bb
+  处理：仅将4处本机绝对路径替换为<PROJECT_ROOT>、<BRIDGE_DIR>、<VISION_INPUT_VIDEO>；
+        时间戳、TX/ACK/STATE数值、行数和行顺序均保持原始记录。
+
+配套软件版本校验（当时的实际运行文件）：
+  YawBridge.exe SHA-256：7347ae6529dbc827b2b6b8b352a174457f33d044b0acf890cc2d875768ade9f
+  STM32 EC_ServoBench.elf SHA-256：1b6b220f89a84e2aa2dcb1f950daa2f86868d026e790b3817573992bfe41aee9
+
+时间：日志为电脑本地时间（Asia/Shanghai），2026-12-18 20:26:54.119～20:27:19.038。

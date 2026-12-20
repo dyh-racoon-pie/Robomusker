@@ -1,0 +1,40 @@
+2026-12-18 C++桥接 → 最新版视觉 → COM3 → STM32 实板核对
+
+工具：ST-LINK SWD + STM32_Programmer_CLI，HOTPLUG只读，不暂停/不改写。
+
+地址（来自EC_ServoBench_sendmeaage.elf符号）：
+  yaw_motion = 0x20000078
+    +0x00 pos_mdeg
+    +0x04 target_mdeg
+    +0x08 vel_mdeg_per_tick
+    +0x0C max_vel_mdeg_per_tick
+    +0x14 max_mdeg
+  latched_move = 0x200000C4
+  TIM4 base 0x40000000
+    +0x28 PSC, +0x2C ARR, +0x3C CCR3(TIM4_CH3 PB8)
+
+静止基准（未运行桥接）：
+  yaw_motion: pos=106000 mdeg, target=106000, vel=0, max_vel=2000
+  TIM4: PSC=71, ARR=19999, CCR3=1500
+  解释：PSC=71 -> 1MHz计数，ARR=19999 -> 50Hz周期；CCR3=1500us -> 90°。
+
+桥接运行期间（第一轮原始C++桥接）：
+  yaw_motion: pos=76824 mdeg, target=90000, vel=+1894, max_vel=3000
+  解释：固件确实在运行G流位置规划，目标90°、速度上限由旧锁存200提高至300°/s，位置正在变化。
+
+桥接运行期间（新版C++桥接，自动设置YAW_AIM_STREAM并启动最新版视觉）：
+  yaw_motion: pos=115000 mdeg, target=115000, vel=0, max_vel=3000
+  TIM4 CCR3=1796 us
+  解释：目标/位置已变为115°，PWM比较值由1500us升到1796us（名义90°->115°理论上1778us；两次SWD读取之间位置仍在运动，故读数略有差）。MCU确实在更新TIM4_CH3输出。
+
+新版桥接正常结束后：
+  yaw_motion: pos=90000 mdeg, target=90000, vel=0, max_vel=3000
+  TIM4 CCR3=1500 us
+  解释：桥接EOF后原逻辑补发G 90 90，固件已回90°中位并输出1500us。
+
+另一次用户仍运行VS调试时：
+  系统中OpenCVCourse-.exe (x64\Debug, PID21964)持有COM3；
+  YawBridge写COM3返回错误5（拒绝访问），pyserial同样PermissionError 13。
+  进程结束后端口立即可打开。
+
+结论：端口空闲时，新版C++桥接→最新版视觉→COM3→固件解析→位置规划→TIM4 PWM整条软件/单片机输出链已实际改变。机械是否动作由舵机供电、接线和舵机本体决定，不能由SWD读取替代目视。
