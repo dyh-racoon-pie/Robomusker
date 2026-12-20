@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾取小车 · 四麦轮控制仿真</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1722;--panel:#182533;--line:#304253;--text:#eff5fa;--muted:#a3b4c5;--blue:#57c6fc;--green:#57d7ac;--orange:#ffb76c}
+*{box-sizing:border-box}body{margin:0;padding:24px;font:15px system-ui,"Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:1200px;margin:auto}header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}h1{margin:0;font-size:27px}h2{font-size:17px;margin:0 0 12px}p{margin:8px 0;color:var(--muted);line-height:1.5}.badge{font-size:12px;padding:6px 10px;background:#243641;border:1px solid #3a5362;border-radius:5px;white-space:nowrap}
+.layout{display:grid;gap:16px;grid-template-columns:minmax(340px,1.42fr) minmax(310px,1fr)}.card{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px}canvas{display:block;width:100%;border-radius:8px;background:#0d1c29}#scene{aspect-ratio:1.35}#chart{aspect-ratio:3.2}.control{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+button{font:inherit;color:var(--text);border:1px solid #486272;background:#263a4a;border-radius:8px;padding:10px 8px;cursor:pointer}button:hover,button.active{background:#245a70;border-color:var(--blue)}button.stop{background:#582e38;border-color:#995560}button.primary{background:#147596;border-color:#6acdf1;color:white;font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}input{width:100%;accent-color:var(--blue)}.data{display:grid;grid-template-columns:1fr 1fr;gap:8px}.wheel{background:#12202c;border:1px solid #314453;border-radius:8px;padding:10px;font-variant-numeric:tabular-nums}.wheel strong{display:block;font-size:22px;color:var(--green);margin:4px 0}.small{font-size:12px;color:var(--muted)}.legend{display:flex;gap:16px;flex-wrap:wrap}.bar{height:1px;background:var(--line);margin:16px 0}.status{font-size:19px;color:var(--blue)}.bottom{margin-top:16px}kbd{font:inherit;background:#243746;padding:1px 5px;border-radius:4px}.mono{font-family:monospace}
+@media(max-width:850px){.layout{grid-template-columns:1fr}body{padding:12px}.badge{white-space:normal}}
+</style></head>
+<body><main>
+<header><div><h1>拾取小车 · 四麦轮底盘控制</h1><p>简化运动学与四电机 PI 速度环演示；独立离线运行</p></div><span class="badge">软件模型 · 非 Gazebo / 非实物</span></header>
+<div class="layout">
+<section class="card"><div class="row"><h2>俯视运动仿真</h2><span id="status" class="status">STOP</span></div><canvas id="scene" width="800" height="600" aria-label="麦轮小车运动轨迹"></canvas>
+<div class="row"><p class="small" id="pose">X 0.00 m · Y 0.00 m · θ 0°</p><button id="reset">复位轨迹</button></div></section>
+<section class="card"><h2>遥控指令</h2><div class="row"><label for="speed">目标轮速上限</label><strong><span id="setpoint">75</span> RPM</strong></div><input id="speed" type="range" min="15" max="100" value="75" step="5">
+<div class="control"><button data-cmd="q">Q 左转 ↶</button><button data-cmd="w">W 前进 ↑</button><button data-cmd="e">E 右转 ↷</button><button data-cmd="a">A 左移 ←</button><button class="stop active" data-cmd="x">X 停车</button><button data-cmd="d">D 右移 →</button><span></span><button data-cmd="s">S 后退 ↓</button></div>
+<div class="row"><button class="primary" id="auto">自动演示</button><button id="save">导出采样 CSV</button></div><p class="small">可点击按钮，也可用 W/S/A/D/Q/E/X。手动指令持续，点击停车后归零。</p><div class="bar"></div>
+<h2>四轮速度反馈（模拟值）</h2><div class="data" id="wheels"></div></section>
+</div><section class="card bottom"><div class="row"><h2>左前轮速度响应</h2><div class="legend"><span style="color:var(--orange)">● 目标 RPM</span><span style="color:var(--green)">● 模拟反馈 RPM</span></div></div><canvas id="chart" width="960" height="280" aria-label="目标与反馈速度曲线"></canvas><p class="small">轮径 80 mm；轴距 200 mm；轮距暂取 250 mm；速度反馈为一阶电机数学模型，非编码器实测。PI: Kp=0.025, Ki=0.08，采样步长 20 ms。</p></section>
+</main>
+<script>
+"use strict";
+const R=.04,L=.225,DT=.02,KP=.025,KI=.08;
+const $=id=>document.getElementById(id), canvas=$("scene"),ctx=canvas.getContext("2d"), chart=$("chart"),g=chart.getContext("2d");
+const keys={w:[1,1,1,1],s:[-1,-1,-1,-1],a:[-1,1,1,-1],d:[1,-1,-1,1],q:[-1,1,-1,1],e:[1,-1,1,-1],x:[0,0,0,0]};
+const names={w:"前进",s:"后退",a:"左移",d:"右移",q:"原地左转",e:"原地右转",x:"STOP · 停车"};
+let cmd="x",rpm=[0,0,0,0],integral=[0,0,0,0],pwm=[0,0,0,0],target=[0,0,0,0],pos=[0,0,0],t=0,track=[[0,0]],samples=[],autoStart=null,lastSample=0;
+const wheelLabels=["FL 左前","FR 右前","RL 左后","RR 右后"];
+for(let i=0;i<4;i++){let e=document.createElement("div");e.className="wheel";e.innerHTML="<span>"+wheelLabels[i]+"</span><strong id='rpm"+i+"'>0.0</strong><span class='small' id='detail"+i+"'>目标 0 · PWM 0</span>";$("wheels").append(e)}
+function setCommand(k,manual=true){if(!(k in keys))return;if(manual){autoStart=null;$("auto").textContent="自动演示"}cmd=k;$("status").textContent=names[k];document.querySelectorAll("[data-cmd]").forEach(b=>b.classList.toggle("active",b.dataset.cmd===k))}
+document.querySelectorAll("[data-cmd]").forEach(b=>b.addEventListener("click",()=>setCommand(b.dataset.cmd)));
+document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;const k=e.key.toLowerCase();if(k in keys){e.preventDefault();if(!e.repeat)setCommand(k)}});
+$("speed").addEventListener("input",()=>$("setpoint").textContent=$("speed").value);
+$("reset").onclick=()=>{setCommand("x");rpm.fill(0);integral.fill(0);pwm.fill(0);pos=[0,0,0];track=[[0,0]];samples=[];lastSample=t};
+$("auto").onclick=()=>{if(autoStart!==null){setCommand("x");return}autoStart=t;$("auto").textContent="停止演示";setCommand("w",false)};
+$("save").onclick=()=>{let s="time_s,command,target_fl,target_fr,target_rl,target_rr,sim_fl,sim_fr,sim_rl,sim_rr,pwm_fl,pwm_fr,pwm_rl,pwm_rr\n"+samples.map(x=>[x.t,x.cmd,...x.target,...x.rpm,...x.pwm].map(y=>typeof y==="number"?y.toFixed(3):y).join(",")).join("\n");let link=document.createElement("a");link.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));link.download="simulated_wheel_response.csv";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+function step(){t+=DT;if(autoStart!==null){const seq=["w","x","s","x","a","x","d","x","q","x","e","x"];const idx=Math.floor((t-autoStart)/2.4);if(idx>=seq.length){setCommand("x")}else if(cmd!==seq[idx])setCommand(seq[idx],false)}
+  target=keys[cmd].map(v=>v*Number($("speed").value));
+  for(let i=0;i<4;i++){const err=target[i]-rpm[i];integral[i]=clamp(integral[i]+err*DT,-12.5,12.5);let u=clamp(KP*err+KI*integral[i],-1,1);if(!target[i]){u=0;integral[i]=0}pwm[i]=Math.round(u*255);rpm[i]+=(u*110-rpm[i])*DT/.3}
+  const [fl,fr,rl,rr]=rpm.map(v=>v*2*Math.PI/60);
+  const vx=R/4*(fl+fr+rl+rr),vy=R/4*(-fl+fr+rl-rr),wz=R/(4*L)*(-fl+fr-rl+rr);
+  pos[0]+=(Math.cos(pos[2])*vx-Math.sin(pos[2])*vy)*DT;pos[1]+=(Math.sin(pos[2])*vx+Math.cos(pos[2])*vy)*DT;pos[2]+=wz*DT;
+  if(t-lastSample>=.1){lastSample=t;track.push([pos[0],pos[1]]);if(track.length>1000)track.shift();samples.push({t,cmd,target:[...target],rpm:[...rpm],pwm:[...pwm]});if(samples.length>10000)samples.shift()}
+}
+function draw(){
+ const W=canvas.width,H=canvas.height,scale=125;const ox=W/2-pos[0]*scale,oy=H/2+pos[1]*scale;
+ ctx.clearRect(0,0,W,H);ctx.fillStyle="#0d1c29";ctx.fillRect(0,0,W,H);
+ ctx.strokeStyle="#263d4b";ctx.lineWidth=1;const spacing=scale*.25;
+ for(let x=((ox%spacing)+spacing)%spacing;x<W;x+=spacing){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}
+ for(let y=((oy%spacing)+spacing)%spacing;y<H;y+=spacing){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+ ctx.strokeStyle="#6fc4df";ctx.lineWidth=2;ctx.beginPath();track.forEach(([x,y],i)=>{const px=ox+x*scale,py=oy-y*scale;i?ctx.lineTo(px,py):ctx.moveTo(px,py)});ctx.stroke();
+ ctx.save();ctx.translate(W/2,H/2);ctx.rotate(-pos[2]);ctx.scale(scale*2.7,scale*2.7); // enlarged chassis drawing for visibility; trajectory scale is physical
+ ctx.fillStyle="#4b596b";ctx.strokeStyle="#a6becf";ctx.lineWidth=.006;ctx.beginPath();ctx.roundRect(-.125,-.09,.25,.18,.012);ctx.fill();ctx.stroke();
+ ctx.fillStyle="#e6b05b";ctx.fillRect(-.098,-.035,.09,.07);ctx.fillStyle="#147b61";ctx.fillRect(.012,-.03,.065,.06);
+ ctx.fillStyle="#57c6fc";ctx.fillRect(.114,-.07,.012,.14);
+ for(let i=0;i<4;i++){let x=i<2?.1:-.1,y=i%2?.125:-.125;ctx.save();ctx.translate(x,y);ctx.fillStyle="#131b24";ctx.strokeStyle="#9fb4bf";ctx.lineWidth=.004;ctx.beginPath();ctx.roundRect(-.04,-.018,.08,.036,.009);ctx.fill();ctx.stroke();ctx.strokeStyle="#d6e2e8";ctx.lineWidth=.003;for(let j=-2;j<=2;j++){ctx.beginPath();const slope=(i===0||i===3)?1:-1;ctx.moveTo(j*.013-.009,-.016);ctx.lineTo(j*.013+.009*slope,.016);ctx.stroke()}ctx.restore()}
+ ctx.restore();ctx.fillStyle="#9db3c5";ctx.font="15px sans-serif";ctx.fillText("网格：0.25 m｜小车图标放大显示",18,H-18);
+ $("pose").textContent="X "+pos[0].toFixed(2)+" m · Y "+pos[1].toFixed(2)+" m · θ "+(pos[2]*180/Math.PI).toFixed(1)+"°";
+ for(let i=0;i<4;i++){$("rpm"+i).textContent=rpm[i].toFixed(1)+" RPM";$("detail"+i).textContent="目标 "+target[i].toFixed(0)+" · PWM "+pwm[i]}
+ const cw=chart.width,ch=chart.height,left=56,right=cw-13,top=15,bottom=ch-35;g.fillStyle="#0d1c29";g.fillRect(0,0,cw,ch);
+ for(const v of [-100,-50,0,50,100]){let y=top+(110-v)/220*(bottom-top);g.strokeStyle="#314352";g.beginPath();g.moveTo(left,y);g.lineTo(right,y);g.stroke();g.fillStyle="#a3b4c5";g.font="14px sans-serif";g.fillText(v+"",8,y+4)}
+ const recent=samples.slice(-150);for(let type of ["target","rpm"]){g.strokeStyle=type==="target"?"#ffb76c":"#57d7ac";g.lineWidth=2.7;g.beginPath();recent.forEach((s,i)=>{let x=left+i*(right-left)/Math.max(149,recent.length-1),y=top+(110-s[type][0])/220*(bottom-top);i?g.lineTo(x,y):g.moveTo(x,y)});g.stroke()}
+ g.fillStyle="#a3b4c5";g.fillText("最近约 15 秒 · RPM vs. time",left,ch-10);
+}
+let last=performance.now(),acc=0;function tick(now){acc+=Math.min(.10,(now-last)/1000);last=now;while(acc>=DT){step();acc-=DT}draw();requestAnimationFrame(tick)}requestAnimationFrame(tick);
+</script></body></html>

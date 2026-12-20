@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "author": "JoyWang-wjy",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joy",
+      "top": 20,
+      "left": 280,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["nucleo:3V3.2", "joy:VCC", "red", []],
+    ["nucleo:GND.1", "joy:GND", "black", []],
+    ["nucleo:PA0", "joy:VERT", "green", []],
+    ["nucleo:PA1", "joy:HORZ", "blue", []],
+    ["nucleo:PB0", "joy:SEL", "orange", []],
+    ["nucleo:PA9", "nucleo:PA10", "purple", []],
+    ["nucleo:PA2", "$serialMonitor:RX", "", []],
+    ["nucleo:PA3", "$serialMonitor:TX", "", []]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  },
+  "dependencies": {}
+}

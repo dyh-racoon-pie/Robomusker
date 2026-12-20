@@ -1,0 +1,57 @@
+中期考核.zip大文件分卷说明
+==============================
+GitHub普通Git仓库限制单个文件不超过100 MiB。本目录中超过100 MiB的文件没有直接提交原文件，
+而是按二进制顺序切为若干90 MiB或更小的分卷，文件名是在原文件名后追加.part001、.part002等。
+其余文件保持原名、原目录和原内容。下面的SHA-256指合并还原后的原始文件。
+
+原始相对路径：电控组/任务1、4、5/展示视频/屏幕录制 2026-12-20 161643.mp4
+原始大小：117039508 字节
+原始SHA-256：775d3666df6f716dd490116132b6dafec5c5aca359aeab3a44d72329228453bf
+  分卷 屏幕录制 2026-12-20 161643.mp4.part001  94371840 字节  SHA-256 c22756285e134f86182d6f84e4fc81baaad10e37da287ec5b50b507f882de7bd
+  分卷 屏幕录制 2026-12-20 161643.mp4.part002  22667668 字节  SHA-256 86ea87211874c280cb14fba17248969230822686ad24892b782631371efc855d
+
+原始相对路径：电控组/任务1、4、5/展示视频/屏幕录制 2026-12-20 200936.mp4
+原始大小：116925399 字节
+原始SHA-256：5ca1df6dacfb0d97b81a34a1f94d516bacf7a611276e210109f467dab72f6325
+  分卷 屏幕录制 2026-12-20 200936.mp4.part001  94371840 字节  SHA-256 2a8e0be12378157e6f03ade2780c7d407bb6945f1ebec6dee75f453cf9cfdcf3
+  分卷 屏幕录制 2026-12-20 200936.mp4.part002  22553559 字节  SHA-256 f0b0648b6ac01d1f9368d2a17371a35e7dfe1fe0329ed381a25c9d5f3e8a9154
+
+原始相对路径：算法组/OpenCVCourse-/OpenCVCourse-/opencv_world450d.dll
+原始大小：117286400 字节
+原始SHA-256：08aeae0f13d5b07a5ee83f527b0b710f2789de9041b7c5aa36ebf711a319d7f8
+  分卷 opencv_world450d.dll.part001  94371840 字节  SHA-256 54b0dbc4dc751abc118fa677ca05d5ad952ee577fb4035e98e38faf5b5b99436
+  分卷 opencv_world450d.dll.part002  22914560 字节  SHA-256 62259b8cb5317ac5bd7ecab1aa76bcc436712a0f79e61353b4da299ff04cdc19
+
+原始相对路径：算法组/OpenCVCourse-/OpenCVCourse-/x64/Debug/opencv_world450d.dll
+原始大小：117286400 字节
+原始SHA-256：08aeae0f13d5b07a5ee83f527b0b710f2789de9041b7c5aa36ebf711a319d7f8
+  分卷 opencv_world450d.dll.part001  94371840 字节  SHA-256 54b0dbc4dc751abc118fa677ca05d5ad952ee577fb4035e98e38faf5b5b99436
+  分卷 opencv_world450d.dll.part002  22914560 字节  SHA-256 62259b8cb5317ac5bd7ecab1aa76bcc436712a0f79e61353b4da299ff04cdc19
+
+原始相对路径：算法组/OpenCVCourse-/OpenCVCourse-/x64/Debug/opencv_world500d.dll
+原始大小：140424704 字节
+原始SHA-256：c9bfb91b5fb4cf045f7873280d8ee91341b9f351981549a39e688b544d279199
+  分卷 opencv_world500d.dll.part001  94371840 字节  SHA-256 9a80bc63fad25cf09f8ff4d03013534fb19a0ad1e485392d01c0105bc741be3a
+  分卷 opencv_world500d.dll.part002  46052864 字节  SHA-256 47055b044cfa6a3434d2bf6c18087f83853314d20b506798d133ea6febecb0e0
+
+原始相对路径：算法组/OpenCVCourse-/x64/Debug/opencv_world450d.dll
+原始大小：117286400 字节
+原始SHA-256：08aeae0f13d5b07a5ee83f527b0b710f2789de9041b7c5aa36ebf711a319d7f8
+  分卷 opencv_world450d.dll.part001  94371840 字节  SHA-256 54b0dbc4dc751abc118fa677ca05d5ad952ee577fb4035e98e38faf5b5b99436
+  分卷 opencv_world450d.dll.part002  22914560 字节  SHA-256 62259b8cb5317ac5bd7ecab1aa76bcc436712a0f79e61353b4da299ff04cdc19
+
+原始相对路径：算法组/OpenCVCourse-/x64/Debug/opencv_world500d.dll
+原始大小：140424704 字节
+原始SHA-256：c9bfb91b5fb4cf045f7873280d8ee91341b9f351981549a39e688b544d279199
+  分卷 opencv_world500d.dll.part001  94371840 字节  SHA-256 9a80bc63fad25cf09f8ff4d03013534fb19a0ad1e485392d01c0105bc741be3a
+  分卷 opencv_world500d.dll.part002  46052864 字节  SHA-256 47055b044cfa6a3434d2bf6c18087f83853314d20b506798d133ea6febecb0e0
+
+合并方法（PowerShell，在分卷所在目录执行；把文件名换成上面对应名称）：
+$n='原始文件名'; $out=[IO.File]::Create((Join-Path $PWD $n));
+Get-ChildItem -LiteralPath . -Filter ($n+'.part*') | Sort-Object Name | ForEach-Object {
+  $in=[IO.File]::OpenRead($_.FullName); try{$in.CopyTo($out)}finally{$in.Dispose()} }; $out.Dispose()
+合并后计算 Get-FileHash -Algorithm SHA256 .\$n，应与上面对应原始SHA-256一致。
+
+未上传的本机临时/编译缓存：
+路径中包含.vs或__pycache__、文件名以~$开头的Office锁文件，以及.obj/.o/.pdb/.ilk/.tlog/.ipdb/.iobj/.su/.cyclo/.pyc等中间文件。
+共排除89个文件，3833326456字节。原因是这些是Visual Studio、编译器和Word运行产生的临时文件，不属于提交材料。
