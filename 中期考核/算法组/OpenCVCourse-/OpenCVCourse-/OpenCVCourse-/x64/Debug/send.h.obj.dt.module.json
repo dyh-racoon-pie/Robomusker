@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "OpenCVCourse-\\x64\\Debug\\send.h.obj.dt.obj",
+            "outputs": [
+                "OpenCVCourse-\\x64\\Debug\\send.h.obj.dt.module.json",
+                "OpenCVCourse-\\x64\\Debug\\send.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
